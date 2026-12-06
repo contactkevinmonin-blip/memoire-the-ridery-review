@@ -171,7 +171,10 @@ const state = {
   sectionRatings: {}, // { secId: { rating: 'good'|'mid'|'bad', author: 'prof'|'kevin' } }
   annotations: [],    // [{ id, page, x, y, verdict, target, comment, author, createdAt }]
   gridEval: {},       // { blockId: { verdict: 'good'|'mid'|'bad'|'', comment: '', author: 'prof'|'kevin' } }
-  qcmAnswers: {},     // { qId: { choice: string, custom: string } }
+  qcms: [             // Versioned QCMs: QCM #1, QCM #2, QCM #3...
+    { id: 1, label: "QCM #1", author: "prof", updatedAt: null, answers: {} }
+  ],
+  activeQcmIndex: 0,
   editingAnnoId: null,
   pendingCoords: null,
 };
@@ -189,6 +192,21 @@ function showToast(msg) {
   setTimeout(() => t.classList.remove("show"), 2700);
 }
 
+function applyParsedData(parsed) {
+  if (!parsed) return;
+  state.annotations = parsed.annotations || [];
+  state.sectionRatings = parsed.sectionRatings || {};
+  state.gridEval = parsed.gridEval || {};
+  if (Array.isArray(parsed.qcms) && parsed.qcms.length > 0) {
+    state.qcms = parsed.qcms;
+  } else if (parsed.qcmAnswers && Object.keys(parsed.qcmAnswers).length > 0) {
+    state.qcms = [{ id: 1, label: "QCM #1", author: "prof", updatedAt: new Date().toISOString(), answers: parsed.qcmAnswers }];
+  } else {
+    state.qcms = [{ id: 1, label: "QCM #1", author: "prof", updatedAt: null, answers: {} }];
+  }
+  state.activeQcmIndex = state.qcms.length - 1;
+}
+
 function loadState() {
   if (location.hash.startsWith("#annos=")) {
     try {
@@ -196,10 +214,7 @@ function loadState() {
       const jsonStr = decodeURIComponent(escape(atob(b64)));
       const parsed = JSON.parse(jsonStr);
       if (parsed) {
-        state.annotations = parsed.annotations || [];
-        state.sectionRatings = parsed.sectionRatings || {};
-        state.gridEval = parsed.gridEval || {};
-        state.qcmAnswers = parsed.qcmAnswers || {};
+        applyParsedData(parsed);
         saveState(false);
         showToast("Correction complète chargée depuis le lien partagé !");
         return;
@@ -211,11 +226,7 @@ function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
-      const parsed = JSON.parse(raw);
-      state.annotations = parsed.annotations || [];
-      state.sectionRatings = parsed.sectionRatings || {};
-      state.gridEval = parsed.gridEval || {};
-      state.qcmAnswers = parsed.qcmAnswers || {};
+      applyParsedData(JSON.parse(raw));
     }
   } catch (e) {}
 }
@@ -227,13 +238,14 @@ function saveState(updateUI = true) {
       sectionRatings: state.sectionRatings,
       annotations: state.annotations,
       gridEval: state.gridEval,
-      qcmAnswers: state.qcmAnswers,
+      qcms: state.qcms,
     })
   );
   if (updateUI) {
     renderSections();
     renderAnnotationsList();
     renderAllPagePins();
+    renderEndQcm();
   }
 }
 
@@ -250,6 +262,7 @@ async function init() {
 
   renderSections();
   renderAnnotationsList();
+  renderEndQcm();
   await buildPagePlaceholders();
   setupObserver();
   setupEvents();
@@ -631,19 +644,46 @@ function saveGridModal() {
   showToast("Grille d’évaluation enregistrée !");
 }
 
-// 10-Question QCM Modal
-function openQcmModal() {
-  const body = document.getElementById("qcmModalBody");
+// Embedded Versioned QCM at the end of the mémoire (QCM #1, QCM #2, QCM #3...)
+function renderEndQcm() {
+  const bar = document.getElementById("qcmVersionsBar");
+  const body = document.getElementById("endQcmBody");
+  const meta = document.getElementById("qcmMetaInfo");
+  if (!bar || !body) return;
+
+  if (state.activeQcmIndex >= state.qcms.length) state.activeQcmIndex = state.qcms.length - 1;
+  const activeQcm = state.qcms[state.activeQcmIndex];
+
+  // Render version pills (QCM #1, QCM #2...)
+  bar.innerHTML = "";
+  state.qcms.forEach((qcm, idx) => {
+    const answered = Object.values(qcm.answers || {}).filter((x) => x && (x.choice || x.custom)).length;
+    const pill = document.createElement("button");
+    pill.className = `qcm-ver-pill ${idx === state.activeQcmIndex ? "active" : ""}`;
+    const who = qcm.author === "kevin" ? "🎓" : "👨‍🏫";
+    pill.textContent = `${who} ${qcm.label} (${answered}/${QCM_QUESTIONS.length})`;
+    pill.onclick = () => {
+      readCurrentQcmInputs();
+      state.activeQcmIndex = idx;
+      renderEndQcm();
+    };
+    bar.appendChild(pill);
+  });
+
+  const answeredCount = Object.values(activeQcm.answers || {}).filter((x) => x && (x.choice || x.custom)).length;
+  const dateTxt = activeQcm.updatedAt ? ` · Mis à jour le ${new Date(activeQcm.updatedAt).toLocaleString("fr-FR")}` : "";
+  meta.textContent = `${activeQcm.label} (${answeredCount}/${QCM_QUESTIONS.length} réponses)${dateTxt}`;
+
   body.innerHTML = "";
   QCM_QUESTIONS.forEach((item) => {
-    const saved = state.qcmAnswers[item.id] || { choice: "", custom: "" };
+    const saved = (activeQcm.answers && activeQcm.answers[item.id]) || { choice: "", custom: "" };
     const card = document.createElement("div");
     card.className = "qcm-card";
     card.dataset.qid = item.id;
 
     let optsHtml = item.opts
       .map(
-        (opt, i) => `
+        (opt) => `
       <label class="qcm-opt">
         <input type="radio" name="qcm_${item.id}" value="${escapeHtml(opt)}" ${saved.choice === opt ? "checked" : ""} />
         <span>${escapeHtml(opt)}</span>
@@ -664,34 +704,56 @@ function openQcmModal() {
     customInput.addEventListener("focus", () => {
       card.querySelector('input[value="__CUSTOM__"]').checked = true;
     });
+    customInput.addEventListener("input", () => {
+      readCurrentQcmInputs();
+      saveState(false);
+    });
+    card.querySelectorAll('input[type="radio"]').forEach((r) => {
+      r.addEventListener("change", () => {
+        readCurrentQcmInputs();
+        saveState(false);
+      });
+    });
     body.appendChild(card);
   });
-  updateQcmProgress();
-  document.getElementById("qcmModalBackdrop").classList.add("open");
 }
 
-function updateQcmProgress() {
-  const answered = Object.values(state.qcmAnswers).filter((x) => x && (x.choice || x.custom)).length;
-  document.getElementById("qcmProgress").textContent = `${answered} / ${QCM_QUESTIONS.length} questions répondues`;
-}
-
-function saveQcmModal() {
-  document.querySelectorAll("#qcmModalBody .qcm-card").forEach((card) => {
+function readCurrentQcmInputs() {
+  const activeQcm = state.qcms[state.activeQcmIndex];
+  if (!activeQcm) return;
+  document.querySelectorAll("#endQcmBody .qcm-card").forEach((card) => {
     const qid = card.dataset.qid;
     const checked = card.querySelector(`input[name="qcm_${qid}"]:checked`);
     const custom = card.querySelector(".qcm-custom").value.trim();
     if (checked || custom) {
-      state.qcmAnswers[qid] = {
+      activeQcm.answers[qid] = {
         choice: checked ? checked.value : custom ? "__CUSTOM__" : "",
         custom,
-        author: state.currentAuthor,
       };
     }
   });
+  activeQcm.author = state.currentAuthor;
+  activeQcm.updatedAt = new Date().toISOString();
+}
+
+function scrollToEndQcm() {
+  const sec = document.getElementById("endQcmSection");
+  if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function createNewQcmVersion() {
+  readCurrentQcmInputs();
+  const nextNum = state.qcms.length + 1;
+  state.qcms.push({
+    id: nextNum,
+    label: `QCM #${nextNum}`,
+    author: state.currentAuthor,
+    updatedAt: new Date().toISOString(),
+    answers: {},
+  });
+  state.activeQcmIndex = state.qcms.length - 1;
   saveState();
-  updateQcmProgress();
-  document.getElementById("qcmModalBackdrop").classList.remove("open");
-  showToast("QCM Bilan enregistré !");
+  showToast(`QCM #${nextNum} créé ! Les réponses précédentes restent enregistrées.`);
 }
 
 // Search 1: Exact Ctrl+F search
@@ -878,18 +940,22 @@ function buildTextReport() {
       lines.push(`   ${a.comment || "(Sans texte)"}`);
     });
 
-  lines.push("\n\n4. QCM BILAN PROFESSEUR (10 QUESTIONS)");
+  lines.push("\n\n4. HISTORIQUE COMPLET DES QCM (QCM #1, #2, #3...)");
   lines.push("----------------------------------------------------");
-  QCM_QUESTIONS.forEach((item) => {
-    const ans = state.qcmAnswers[item.id];
-    lines.push(`\n${item.q}`);
-    if (!ans || (!ans.choice && !ans.custom)) {
-      lines.push("   Réponse : (Non renseignée)");
-    } else if (ans.choice === "__CUSTOM__") {
-      lines.push(`   Réponse libre : ${ans.custom}`);
-    } else {
-      lines.push(`   Choix : ${ans.choice}${ans.custom ? ` | Précision : ${ans.custom}` : ""}`);
-    }
+  state.qcms.forEach((qcm) => {
+    const auth = qcm.author === "kevin" ? "Kévin" : "Professeur";
+    lines.push(`\n>>> ${qcm.label} (${auth}) <<<`);
+    QCM_QUESTIONS.forEach((item) => {
+      const ans = qcm.answers && qcm.answers[item.id];
+      lines.push(`\n${item.q}`);
+      if (!ans || (!ans.choice && !ans.custom)) {
+        lines.push("   Réponse : (Non renseignée)");
+      } else if (ans.choice === "__CUSTOM__") {
+        lines.push(`   Réponse libre : ${ans.custom}`);
+      } else {
+        lines.push(`   Choix : ${ans.choice}${ans.custom ? ` | Précision : ${ans.custom}` : ""}`);
+      }
+    });
   });
 
   return lines.join("\n");
@@ -1014,18 +1080,22 @@ function setupEvents() {
     showToast("Annotation supprimée");
   };
 
-  // Grid & QCM modals
+  // Grid & Embedded QCM controls
   document.getElementById("openGridBtn").onclick = openGridModal;
   document.getElementById("closeGridBtn").onclick = () => document.getElementById("gridModalBackdrop").classList.remove("open");
   document.getElementById("saveGridBtn").onclick = saveGridModal;
   document.getElementById("goToQcmFromGridBtn").onclick = () => {
     saveGridModal();
-    openQcmModal();
+    scrollToEndQcm();
   };
 
-  document.getElementById("openQcmBtn").onclick = openQcmModal;
-  document.getElementById("closeQcmBtn").onclick = () => document.getElementById("qcmModalBackdrop").classList.remove("open");
-  document.getElementById("saveQcmBtn").onclick = saveQcmModal;
+  document.getElementById("openQcmBtn").onclick = scrollToEndQcm;
+  document.getElementById("newQcmBtn").onclick = createNewQcmVersion;
+  document.getElementById("saveEndQcmBtn").onclick = () => {
+    readCurrentQcmInputs();
+    saveState();
+    showToast(`${state.qcms[state.activeQcmIndex].label} enregistré !`);
+  };
 
   // Right sidebar tabs & filters
   document.getElementById("tabAnnos").onclick = () => switchRightTab("annos");
@@ -1041,17 +1111,18 @@ function setupEvents() {
 
   // Share link
   document.getElementById("shareLinkBtn").onclick = async () => {
+    readCurrentQcmInputs();
     const payload = JSON.stringify({
       sectionRatings: state.sectionRatings,
       annotations: state.annotations,
       gridEval: state.gridEval,
-      qcmAnswers: state.qcmAnswers,
+      qcms: state.qcms,
     });
     const b64 = btoa(unescape(encodeURIComponent(payload)));
     const url = `${location.origin}${location.pathname}#annos=${encodeURIComponent(b64)}`;
     try {
       await navigator.clipboard.writeText(url);
-      showToast("Lien complet (notes + grille + QCM) copié !");
+      showToast("Lien complet (notes + grille + tous les QCM) copié !");
     } catch {
       prompt("Copiez ce lien contenant toute votre correction :", url);
     }
@@ -1059,12 +1130,13 @@ function setupEvents() {
 
   // Export JSON
   document.getElementById("exportJsonBtn").onclick = () => {
+    readCurrentQcmInputs();
     const blob = new Blob(
       [JSON.stringify({
         sectionRatings: state.sectionRatings,
         annotations: state.annotations,
         gridEval: state.gridEval,
-        qcmAnswers: state.qcmAnswers,
+        qcms: state.qcms,
       }, null, 2)],
       { type: "application/json" }
     );
@@ -1077,6 +1149,7 @@ function setupEvents() {
 
   // Export TXT Report
   document.getElementById("exportTxtBtn").onclick = () => {
+    readCurrentQcmInputs();
     const blob = new Blob([buildTextReport()], { type: "text/plain;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -1093,11 +1166,7 @@ function setupEvents() {
     const reader = new FileReader();
     reader.onload = () => {
       try {
-        const parsed = JSON.parse(reader.result);
-        state.annotations = parsed.annotations || [];
-        state.sectionRatings = parsed.sectionRatings || {};
-        state.gridEval = parsed.gridEval || {};
-        state.qcmAnswers = parsed.qcmAnswers || {};
+        applyParsedData(JSON.parse(reader.result));
         saveState();
         showToast("Correction complète importée avec succès !");
       } catch {

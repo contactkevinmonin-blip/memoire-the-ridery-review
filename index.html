@@ -38,8 +38,8 @@
       <button id="openGridBtn" class="btn" title="Remarque générale & évaluation structurée (SWOT, PESTEL, Finance, Annexes...)">
         📝 Grille & Avis
       </button>
-      <button id="openQcmBtn" class="btn" style="border-color:#7c3aed;color:#6d28d9;background:#f5f3ff;" title="Questionnaire bilan en 10 questions pour améliorer le mémoire">
-        📋 QCM (10 Q)
+      <button id="openQcmBtn" class="btn" style="border-color:#7c3aed;color:#6d28d9;background:#f5f3ff;" title="Aller à la fin du mémoire pour répondre au QCM bilan">
+        📋 Répondre au QCM
       </button>
       <button id="toggleAnnotate" class="btn active" title="Cliquer n'importe où sur le document pour annoter">
         ✏️ Annoter : ON
@@ -76,6 +76,24 @@
         <button id="zoomInBtn">+</button>
       </div>
       <div id="pdfPagesContainer" style="display:flex;flex-direction:column;align-items:center;gap:18px;"></div>
+
+      <!-- Embedded QCM at the very end of the mémoire -->
+      <section id="endQcmSection" class="end-qcm-section">
+        <div class="end-qcm-header">
+          <div>
+            <h2>📋 QCM Bilan Professeur (10 questions)</h2>
+            <span id="qcmMetaInfo" style="font-size:12px;color:var(--muted);"></span>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <button id="newQcmBtn" class="btn" style="border-color:#7c3aed;color:#6d28d9;background:#f5f3ff;" title="Archiver ce QCM et en démarrer un nouveau (QCM #2, #3...)">
+              ➕ Nouveau QCM
+            </button>
+            <button id="saveEndQcmBtn" class="btn primary">💾 Enregistrer ce QCM</button>
+          </div>
+        </div>
+        <div id="qcmVersionsBar" class="qcm-versions-bar"></div>
+        <div id="endQcmBody"></div>
+      </section>
     </section>
 
     <!-- Right Sidebar: Annotations & Résultats de recherche -->
@@ -135,23 +153,8 @@
       </div>
       <div id="gridModalBody" class="modal-body"></div>
       <div class="modal-foot">
-        <button id="goToQcmFromGridBtn" class="btn" style="border-color:#7c3aed;color:#6d28d9;">Passer au QCM Bilan (10 Q) →</button>
+        <button id="goToQcmFromGridBtn" class="btn" style="border-color:#7c3aed;color:#6d28d9;">Aller au QCM à la fin →</button>
         <button id="saveGridBtn" class="btn primary">Enregistrer la grille</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- 10-Question QCM Modal -->
-  <div id="qcmModalBackdrop" class="modal-backdrop">
-    <div class="modal wide">
-      <div class="modal-head">
-        <h3>📋 QCM Bilan Professeur — 10 questions pour améliorer le mémoire</h3>
-        <button id="closeQcmBtn" class="btn sm">✕ Fermer</button>
-      </div>
-      <div id="qcmModalBody" class="modal-body"></div>
-      <div class="modal-foot">
-        <span id="qcmProgress" style="font-size:12px;color:var(--muted);margin-right:auto;"></span>
-        <button id="saveQcmBtn" class="btn primary">Enregistrer le QCM</button>
       </div>
     </div>
   </div>
