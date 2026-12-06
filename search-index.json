@@ -1,0 +1,581 @@
+{
+  "totalPages": 55,
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "REMERCIEMENTS",
+      "page": 6,
+      "level": 1
+    },
+    {
+      "id": "sec-2",
+      "title": "INTRODUCTION GÉNÉRALE",
+      "page": 7,
+      "level": 1
+    },
+    {
+      "id": "sec-3",
+      "title": "PARTIE 1 : PRÉSENTATION DE L’ENTREPRISE ET",
+      "page": 8,
+      "level": 1
+    },
+    {
+      "id": "sec-4",
+      "title": "1. LE GROUPE ET L’ENTREPRISE : THE RIDERY",
+      "page": 8,
+      "level": 2
+    },
+    {
+      "id": "sec-5",
+      "title": "1.1 Historique, genèse et fondateurs",
+      "page": 8,
+      "level": 3
+    },
+    {
+      "id": "sec-6",
+      "title": "1.2 Mission, Vision et Valeurs",
+      "page": 8,
+      "level": 3
+    },
+    {
+      "id": "sec-7",
+      "title": "1.3 Les activités principales et les produits",
+      "page": 9,
+      "level": 3
+    },
+    {
+      "id": "sec-8",
+      "title": "1.4 Implantation et organisation géographique",
+      "page": 10,
+      "level": 3
+    },
+    {
+      "id": "sec-9",
+      "title": "1.5 Analyse du Modèle Économique : Le Business Model Canvas (BMC)",
+      "page": 10,
+      "level": 3
+    },
+    {
+      "id": "sec-10",
+      "title": "1.6 Le Marketing Mix de The Ridery (Les 7P)",
+      "page": 11,
+      "level": 3
+    },
+    {
+      "id": "sec-11",
+      "title": "1.7 Brief sur la stratégie d’acquisition client actuelle",
+      "page": 12,
+      "level": 3
+    },
+    {
+      "id": "sec-12",
+      "title": "2. DIAGNOSTIC STRATÉGIQUE DE L’ENVIRONNEMENT",
+      "page": 13,
+      "level": 2
+    },
+    {
+      "id": "sec-13",
+      "title": "2.1 Analyse Macro-environnementale (Modèle PESTEL)",
+      "page": 13,
+      "level": 3
+    },
+    {
+      "id": "sec-14",
+      "title": "2.2 Analyse Micro-environnementale (Les 5 Forces de Porter)",
+      "page": 14,
+      "level": 3
+    },
+    {
+      "id": "sec-15",
+      "title": "2.3 Diagnostic Interne de The Ridery",
+      "page": 15,
+      "level": 3
+    },
+    {
+      "id": "sec-16",
+      "title": "2.3.1 Analyse du portefeuille d’activités (Matrice BCG)",
+      "page": 15,
+      "level": 3
+    },
+    {
+      "id": "sec-17",
+      "title": "2.3.2 Synthèse du Diagnostic : La Matrice SWOT",
+      "page": 15,
+      "level": 3
+    },
+    {
+      "id": "sec-18",
+      "title": "2.3.3 Synthèse stratégique : Le SWOT Croisé (BMC, PESTEL, Porter)",
+      "page": 17,
+      "level": 3
+    },
+    {
+      "id": "sec-19",
+      "title": "3. BILAN DE COMPÉTENCES ET PRÉSENTATION DE MES",
+      "page": 18,
+      "level": 2
+    },
+    {
+      "id": "sec-20",
+      "title": "3.1 Ma place dans l’organisation (Hiérarchie)",
+      "page": 18,
+      "level": 3
+    },
+    {
+      "id": "sec-21",
+      "title": "3.2 Mes missions et compétences développées",
+      "page": 18,
+      "level": 3
+    },
+    {
+      "id": "sec-22",
+      "title": "4. LA PROBLÉMATIQUE ET RÉFLEXIONS THÉORIQUES",
+      "page": 19,
+      "level": 2
+    },
+    {
+      "id": "sec-23",
+      "title": "4.1 Réflexions théoriques sur la problématique",
+      "page": 20,
+      "level": 3
+    },
+    {
+      "id": "sec-24",
+      "title": "SOURCES ET BIBLIOGRAPHIE DE LA PARTIE 1",
+      "page": 22,
+      "level": 1
+    },
+    {
+      "id": "sec-25",
+      "title": "PARTIE 2 : RECHERCHE D’INFORMATIONS ET",
+      "page": 23,
+      "level": 1
+    },
+    {
+      "id": "sec-26",
+      "title": "1. MÉTHODOLOGIE DE RECHERCHE D’INFORMATIONS",
+      "page": 23,
+      "level": 2
+    },
+    {
+      "id": "sec-27",
+      "title": "1.1 L’analyse quantitative : L’extraction des données Shopify via API",
+      "page": 23,
+      "level": 3
+    },
+    {
+      "id": "sec-28",
+      "title": "1.2 L’analyse qualitative interne : L’enquête collaborateurs",
+      "page": 23,
+      "level": 3
+    },
+    {
+      "id": "sec-29",
+      "title": "1.3 L’analyse qualitative externe : L’enquête clients (BtoC)",
+      "page": 24,
+      "level": 3
+    },
+    {
+      "id": "sec-30",
+      "title": "2.1 Le traitement des prospects aux budgets contraints",
+      "page": 24,
+      "level": 3
+    },
+    {
+      "id": "sec-31",
+      "title": "2.2 Le paradoxe de l’attente client : “Conseil Expert” vs “Immédiateté”",
+      "page": 25,
+      "level": 3
+    },
+    {
+      "id": "sec-32",
+      "title": "2.3 L’acceptation de la technologie comme relais de croissance",
+      "page": 27,
+      "level": 3
+    },
+    {
+      "id": "sec-33",
+      "title": "2.4 L’impact sur la performance commerciale",
+      "page": 28,
+      "level": 3
+    },
+    {
+      "id": "sec-34",
+      "title": "3. VALIDATION DE L’HYPOTHÈSE ET SOLUTION",
+      "page": 29,
+      "level": 2
+    },
+    {
+      "id": "sec-35",
+      "title": "PARTIE 3 : PRÉCONISATIONS ET PLAN",
+      "page": 30,
+      "level": 1
+    },
+    {
+      "id": "sec-36",
+      "title": "1. DÉFINITION DE L’ARCHITECTURE TECHNOLOGIQUE",
+      "page": 30,
+      "level": 2
+    },
+    {
+      "id": "sec-37",
+      "title": "1.1 Le socle de communication : Aircall (Téléphonie Cloud)",
+      "page": 30,
+      "level": 3
+    },
+    {
+      "id": "sec-38",
+      "title": "1.2 Le moteur d’Intelligence Artificielle : Transcription et traitement",
+      "page": 30,
+      "level": 3
+    },
+    {
+      "id": "sec-39",
+      "title": "1.3 L’intégration E-commerce : L’automatisation avec Shopify",
+      "page": 31,
+      "level": 3
+    },
+    {
+      "id": "sec-40",
+      "title": "2. LE WORKFLOW OPÉRATIONNEL : LE PARCOURS D’UN",
+      "page": 31,
+      "level": 2
+    },
+    {
+      "id": "sec-41",
+      "title": "3. PLAN DE DÉPLOIEMENT ET CONDUITE DU CHANGEMENT",
+      "page": 32,
+      "level": 2
+    },
+    {
+      "id": "sec-42",
+      "title": "3.1 Calendrier de mise en œuvre",
+      "page": 32,
+      "level": 3
+    },
+    {
+      "id": "sec-43",
+      "title": "3.2 Conduite du changement",
+      "page": 32,
+      "level": 3
+    },
+    {
+      "id": "sec-44",
+      "title": "4.1 Coûts d’implémentation (OPEX mensuel)",
+      "page": 32,
+      "level": 3
+    },
+    {
+      "id": "sec-45",
+      "title": "4.2 Gains de productivité et R.O.I attendu",
+      "page": 33,
+      "level": 3
+    },
+    {
+      "id": "sec-46",
+      "title": "4.2.1 Comparatif : Full Automatisation vs Recrutement d’un(e) secrétaire à",
+      "page": 33,
+      "level": 3
+    },
+    {
+      "id": "sec-47",
+      "title": "4.2.2 Seuil de rentabilité et projection de R.O.I (à partir des marges",
+      "page": 34,
+      "level": 3
+    },
+    {
+      "id": "sec-48",
+      "title": "4.3 Pilotage de la performance : Les KPIs retenus et leur justification",
+      "page": 36,
+      "level": 3
+    },
+    {
+      "id": "sec-49",
+      "title": "5. LIMITES ET RISQUES DU PROJET",
+      "page": 37,
+      "level": 2
+    },
+    {
+      "id": "sec-50",
+      "title": "CONCLUSION GÉNÉRALE",
+      "page": 38,
+      "level": 1
+    },
+    {
+      "id": "sec-51",
+      "title": "CONCLUSION PERSONNELLE",
+      "page": 39,
+      "level": 1
+    },
+    {
+      "id": "sec-52",
+      "title": "BIBLIOGRAPHIE & WEBOGRAPHIE",
+      "page": 40,
+      "level": 1
+    },
+    {
+      "id": "sec-53",
+      "title": "ANNEXES",
+      "page": 41,
+      "level": 1
+    },
+    {
+      "id": "sec-54",
+      "title": "ANNEXE 1 : ENTRETIEN AVEC LUCAS JACQUIER",
+      "page": 41,
+      "level": 1
+    },
+    {
+      "id": "sec-55",
+      "title": "ANNEXE 2 : ENTRETIEN AVEC KÉVIN BRIGANT",
+      "page": 43,
+      "level": 1
+    },
+    {
+      "id": "sec-56",
+      "title": "ANNEXE 3 : RÉSULTATS AGRÉGÉS DU",
+      "page": 45,
+      "level": 1
+    },
+    {
+      "id": "sec-57",
+      "title": "ANNEXE 4 : REPORTING VISUEL EXHAUSTIF DU",
+      "page": 49,
+      "level": 1
+    },
+    {
+      "id": "sec-58",
+      "title": "ANNEXE 5 : ÉCOSYSTÈME TECHNOLOGIQUE",
+      "page": 53,
+      "level": 1
+    },
+    {
+      "id": "sec-59",
+      "title": "ANNEXE 6 : SOURCES DES CALCULS FINANCIERS,",
+      "page": 54,
+      "level": 1
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "text": "MÉMOIRE DE FIN D'ÉTUDE\n\nOptimiser l'efficience de la stratégie d'acquisition en BtoC\n\n\n Présenté par : Kévin MONIN\n\n\n Tuteur The Ridery : Lucas JACQUIER\n Tuteur Rocket School : Thomas GABELLE\n Janvier 2027\n\n\n\n\n X"
+    },
+    {
+      "page": 2,
+      "text": "Table des matières\nREMERCIEMENTS........................................................................................................... 5\nINTRODUCTION GÉNÉRALE.......................................................................................... 6\nPARTIE 1 : PRÉSENTATION DE L’ENTREPRISE ET SYNTHÈSE DES DIAGNOSTICS\nEXTERNES ET INTERNES.............................................................................................. 7\n 1. LE GROUPE ET L’ENTREPRISE : THE RIDERY............................................................... 7\n 1.1 Historique, genèse et fondateurs................................................................................................7\n 1.2 Mission, Vision et Valeurs........................................................................................................... 8\n 1.3 Les activités principales et les produits...................................................................................... 8\n 1. La location (Courte et Longue Durée) : L’innovation majeure. L’entreprise achète du\n matériel neuf aux grandes marques et le loue. La courte durée (journée, semaine)\n cible les besoins ponctuels des voyageurs. La location longue durée (abonnement /\n leasing) s’adresse aux réguliers voulant du matériel récent sans l’acheter.................... 9\n 2. La vente de matériel d’occasion reconditionné : Après amortissement locatif, le\n matériel est inspecté, révisé (garantie de 6 mois) puis revendu sur le marché de\n l’occasion. C’est le pilier de la rentabilité............................................................................ 9\n 3. La vente de matériel neuf : Distribution d’équipements neufs en tant que “Surf\n Shop” premium.......................................................................................................................9\n 4. Le service de réparation : Réparation via un réseau de prestataires qualifiés pour\n prolonger la durée de vie du matériel (Suivi via Google Sheets partagés avec les\n ateliers)....................................................................................................................................9\n 5. L’événementiel : Organisation de “Kite Camps”, sessions tests, afterworks pour\n fédérer la communauté.......................................................................................................... 9\n 1.4 Implantation et organisation géographique.................................................................................9\n 1.5 Analyse du Modèle Économique : Le Business Model Canvas (BMC)...................................... 9\n 1.6 Le Marketing Mix de The Ridery (Les 7P)................................................................................ 10\n 1.7 Brief sur la stratégie d’acquisition client actuelle.......................................................................11\n 2. DIAGNOSTIC STRATÉGIQUE DE L’ENVIRONNEMENT.................................................12\n 2.1 Analyse Macro-environnementale (Modèle PESTEL).............................................................. 12\n 1. Politique :.......................................................................................................................... 12\n 2. Économique :....................................................................................................................12\n 3. Socioculturel :...................................................................................................................13\n 4. Technologique :................................................................................................................ 13\n 5. Environnemental :............................................................................................................ 13\n 6. Légal :................................................................................................................................ 13\n 2.2 Analyse Micro-environnementale (Les 5 Forces de Porter)..................................................... 13\n 1. Menace des nouveaux entrants (Faible à Modérée) :................................................... 13\n 2. Pouvoir de négociation des fournisseurs (Modéré) :................................................... 14\n 3. Pouvoir de négociation des clients (Modéré à Fort) :...................................................14\n 4. Produits de substitution (Faible) :.................................................................................. 14\n 5. Intensité concurrentielle (Faible sur le segment hybride) :..........................................14\n 2.3 Diagnostic Interne de The Ridery............................................................................................. 14"
+    },
+    {
+      "page": 3,
+      "text": "3. BILAN DE COMPÉTENCES ET PRÉSENTATION DE MES MISSIONS.......................... 17\n 3.1 Ma place dans l’organisation (Hiérarchie)................................................................................ 17\n 3.2 Mes missions et compétences développées............................................................................ 17\n 1. Gestion et optimisation e-commerce (Shopify & Web) : Mise à jour quotidienne du\n catalogue produits, création de fiches produits SEO-friendly, et modifications\n structurelles du site web pour améliorer l’expérience utilisateur (UX/UI)...................... 18\n 2. Création technologique de solutions internes (API Shopify en temps réel) :\n Conception et développement d’outils internes pour rationaliser notre écosystème\n logiciel. Création de solutions de remplacement pour la gestion de la réputation en\n ligne, la gestion des réservations de location et l’administration des cours.\n L’ensemble est connecté et automatisé en temps réel via l’API Shopify........................18\n 3. Marketing digital & Communication (Acquisition & Rétention) : Gestion des réseaux\n sociaux et création de contenus. Orchestration des newsletters et intégration d’outils\n communautaires. Pilotage des campagnes multicanales (e-mailing, campagnes SMS,\n diffusions WhatsApp) pour renforcer la fidélisation.........................................................18\n 4. Développement de l’activité commerciale (Vente & Conseil) : Accueil physique et\n téléphonique des clients. Analyse de leurs besoins techniques pour les orienter vers\n la location, le neuf ou l’occasion. Facturation et encaissement......................................18\n 5. Logistique, Gestion des locations et SAV : Administration logistique. Gestion des\n expéditions quotidiennes via nos prestataires, suivi des retours et traitement des\n litiges..................................................................................................................................... 18\n 4. LA PROBLÉMATIQUE ET RÉFLEXIONS THÉORIQUES................................................ 18\n 4.1 Réflexions théoriques sur la problématique..............................................................................19\n 1. Le paradoxe de la relation client en BtoC de niche : Dans le nautisme, le client\n n’achète pas qu’un produit, il achète l’expertise et la réassurance d’un spécialiste.\n Automatiser de manière impersonnelle le traitement des prospects via de simples\n chatbots textuels risquerait de dégrader la valeur perçue de la marque. La théorie du\n Phygital et du commerce conversationnel démontre que la technologie doit agir\n comme un “copilote” invisible, structurant l’information pour que le client reçoive un\n conseil perçu comme humain et personnalisé..................................................................20\n 2. L’Intelligence Artificielle (IA) et l’Hyper-personnalisation : L’interconnexion par API\n entre la téléphonie, une IA de transcription vocale (Speech-to-Text) et un outil de\n génération de devis répond directement à un objectif d’efficience opérationnelle. Cela\n permet de répondre à la contradiction du BtoC moderne : offrir un conseil\n individualisé tout en traitant des volumes importants. Le prospect recevra une\n proposition commerciale adaptée à sa morphologie et à son niveau, reproduisant la\n qualité du conseil d’un conseiller physique...................................................................... 20\n 3. Le Lead Scoring et la rentabilité du temps commercial : En libérant l’équipe de\n vente du traitement manuel des prospects non qualifiés, l’automatisation permet de\n réallouer le temps humain vers les opportunités à forte valeur ajoutée (location longue\n durée, achat de matériel neuf premium). C’est l’application directe des principes\n d’optimisation du temps appliqués à la force de vente....................................................20\nSOURCES ET BIBLIOGRAPHIE DE LA PARTIE 1....................................................... 21\nPARTIE 2 : RECHERCHE D’INFORMATIONS ET JUSTIFICATION DU PROJET....... 21\n 1. MÉTHODOLOGIE DE RECHERCHE D’INFORMATIONS................................................ 22\n 1.1 L’analyse quantitative : L’extraction des données Shopify via API........................................... 22\n 1.2 L’analyse qualitative interne : L’enquête collaborateurs........................................................... 22"
+    },
+    {
+      "page": 4,
+      "text": "1.3 L’analyse qualitative externe : L’enquête clients (BtoC)........................................................... 22\n 2. RÉSULTATS ET DIAGNOSTIC OPÉRATIONNEL : LE COÛT DE LA PROSPECTION.. 23\n 2.1 Le traitement des prospects aux budgets contraints................................................................ 23\n 2.2 Le paradoxe de l’attente client : “Conseil Expert” vs “Immédiateté”......................................... 24\n 2.3 L’acceptation de la technologie comme relais de croissance................................................... 26\n 2.4 L’impact sur la performance commerciale................................................................................ 27\n 3. VALIDATION DE L’HYPOTHÈSE ET SOLUTION.............................................................28\n 1. Maintenir un canal conversationnel fluide (éviter les formulaires bloquants)........... 28\n 2. Préserver l’expertise humaine en bout de chaîne pour la validation technique........ 28\n 3. Fournir à l’équipe commerciale des outils de pré-qualification et de transcription\n performants...........................................................................................................................28\nPARTIE 3 : PRÉCONISATIONS ET PLAN D’ACTIONS................................................ 29\n 1. DÉFINITION DE L’ARCHITECTURE TECHNOLOGIQUE................................................ 29\n 1.1 Le socle de communication : Aircall (Téléphonie Cloud)..........................................................29\n 1.2 Le moteur d’Intelligence Artificielle : Transcription et traitement sémantique........................... 29\n 1.3 L’intégration E-commerce : L’automatisation avec Shopify...................................................... 30\n 2. LE WORKFLOW OPÉRATIONNEL : LE PARCOURS D’UN APPEL...............................30\n 1. L’appel entrant et le routage intelligent : Un numéro Aircall dédié est utilisé\n exclusivement sur les annonces LeBonCoin (le numéro historique de la boutique\n reste direct). De plus, dès la réception de l’appel (Webhook Aircall), n8n vérifie si le\n numéro appelant correspond déjà à un client enregistré dans Shopify : si c’est le cas,\n l’appel court-circuite l’IA et est transféré directement à un conseiller, préservant\n l’expérience « Surf Shop » des clients fidèles...................................................................30\n 2. L’accueil automatisé : L’assistant vocal qualifie brièvement le besoin technique\n (niveau, gabarit, attentes).................................................................................................... 30\n 3. Le recueil des critères budgétaires : L’assistant évalue l’enveloppe budgétaire du\n prospect................................................................................................................................ 30\n 4. L’orientation intelligente :................................................................................................30\n 5. La transition vers l’expertise humaine : L’appel est transmis au conseiller\n commercial, accompagné d’une fiche de synthèse instantanée affichant le profil du\n client et la pré-sélection matérielle. Le conseiller peut alors se concentrer\n exclusivement sur son expertise technique et la validation de la vente........................ 31\n 3. PLAN DE DÉPLOIEMENT ET CONDUITE DU CHANGEMENT...................................... 31\n 3.1 Calendrier de mise en œuvre................................................................................................... 31\n 3.2 Conduite du changement..........................................................................................................31\n 4. MODÉLISATION FINANCIÈRE ET R.O.I........................................................................... 32\n 4.1 Coûts d’implémentation (OPEX mensuel).................................................................. 32\n 4.2 Gains de productivité et R.O.I attendu......................................................................................33\n 4.2.1 Comparatif : Full Automatisation vs Recrutement d’un(e) secrétaire à temps plein 33\n 4.2.2 Seuil de rentabilité et projection de R.O.I (à partir des marges internes)................ 34\n 4.3 Pilotage de la performance : Les KPIs retenus et leur justification............................ 36\n 5. LIMITES ET RISQUES DU PROJET................................................................................. 37\n 1. La terminologie spécifique : Le vocabulaire technique des sports nautiques\n nécessite un apprentissage précis par le modèle de reconnaissance vocale............... 37"
+    },
+    {
+      "page": 5,
+      "text": "2. La flexibilité des requêtes : Pour les demandes atypiques ou multiples, le système\n doit inclure une option de transfert immédiat et fluide vers un interlocuteur humain..37\n 3. Conformité RGPD sans déshumaniser l’accueil : Pour respecter la transparence\n exigée par le RGPD et l’AI Act sans tomber dans un message juridique froid ou un\n serveur vocal « tapez 0 » contraire à l’esprit Surf Shop, l’assistant se présente lui-\n même de manière naturelle et chaleureuse dès le début de l’échange (ex. : « Bonjour,\n bienvenue chez The Ridery ! Je suis l’assistant de l’équipe, je note juste deux ou trois\n infos sur votre pratique pour vous préparer le bon matériel, ou je vous passe un\n conseiller si vous préférez »). En arrière-plan, la conformité repose sur les contrats de\n sous-traitance RGPD (DPA) des outils utilisés (Aircall, n8n, API IA sans\n réentraînement sur les données clients) et sur une durée de conservation limitée des\n fiches prospects dans Shopify (3 ans maximum après le dernier contact,\n conformément aux règles CNIL)......................................................................................... 37\nCONCLUSION GÉNÉRALE........................................................................................... 38\nCONCLUSION PERSONNELLE.................................................................................... 38\nBIBLIOGRAPHIE & WEBOGRAPHIE............................................................................39\nANNEXES....................................................................................................................... 40\nANNEXE 1 : ENTRETIEN AVEC LUCAS JACQUIER (Fondateur de The Ridery)..... 40\nANNEXE 2 : ENTRETIEN AVEC KÉVIN BRIGANT (Client BtoC Premium)............... 42\nANNEXE 3 : RÉSULTATS AGRÉGÉS DU SONDAGE (DONNÉES CHIFFRÉES)........44\nANNEXE 4 : REPORTING VISUEL EXHAUSTIF DU SONDAGE BtoC........................48\nANNEXE 5 : ÉCOSYSTÈME TECHNOLOGIQUE RETENU (OUTILS & LOGOS OFFICIELS).52\nANNEXE 6 : SOURCES DES CALCULS FINANCIERS, TARIFAIRES ET RÉGLEMENTAIRES..\n53"
+    },
+    {
+      "page": 6,
+      "text": "REMERCIEMENTS\nJe tiens tout d’abord à remercier chaleureusement l’ensemble de l’équipe de The Ridery\npour son accueil, sa bienveillance et la confiance qui m’a été accordée tout au long de\ncette année d’alternance. Je remercie tout particulièrement mon tuteur en entreprise,\nLucas Jacquier, pour son accompagnement, ses conseils précieux et le temps qu’il a\nconsacré à ma montée en compétences sur les enjeux de l’acquisition numérique et du\ncommerce BtoC. Mes remerciements s’adressent également à l’équipe pédagogique et\nà la direction de mon école pour la qualité des enseignements dispensés. Les notions\nabordées lors du cursus “Responsable Marketing et Commercial”, et plus\nspécifiquement lors des modules de stratégie et d’acquisition, m’ont fourni un socle\nthéorique indispensable pour mener à bien mes missions en entreprise et rédiger ce\nmémoire. Enfin, je souhaite exprimer ma gratitude envers mes proches pour leur soutien\nindéfectible durant cette année intense de formation et de pratique professionnelle."
+    },
+    {
+      "page": 7,
+      "text": "INTRODUCTION GÉNÉRALE\nLe marché des sports de glisse nautique (Kitesurf, Wingfoil, Surf) connaît depuis\nplusieurs années une forte démocratisation. Poussé par une quête de reconnexion à la\nnature et par l’émergence de nouvelles disciplines accessibles comme le Wingfoil, ce\nsecteur historique se transforme. Néanmoins, il reste caractérisé par une forte\ntechnicité : l’achat de matériel nautique est un acte engageant, tant sur le plan financier\nque sécuritaire. Le consommateur exige un accompagnement expert, ultra-\npersonnalisé, et des conseils pointus sur la compatibilité du matériel avec sa\nmorphologie et son niveau de pratique. C’est dans ce secteur qu’évolue The Ridery, une\nentreprise française spécialisée dans la vente et la location de matériel de glisse\nnautique. Portée par un modèle hybride innovant mêlant boutique physique, e-\ncommerce (Shopify) et location longue durée, l’entreprise connaît une croissance\nrapide. Cependant, cette croissance met aujourd’hui à rude épreuve l’évolutivité de son\nmodèle d’acquisition client. Afin de capter un maximum de trafic et de liquider son stock\nde seconde main, The Ridery utilise fréquemment des marketplaces généralistes\ncomme LeBonCoin. Si cette stratégie génère un volume d’appels entrants considérable,\nelle provoque également un engorgement critique de la force de vente. Les conseillers\ncommerciaux se retrouvent saturés par des appels chronophages émanant de\nprospects non qualifiés, dont le budget est souvent incompatible avec l’offre premium de\nl’entreprise. Cela pose un défi majeur : comment soutenir une croissance à deux chiffres\nsans faire exploser la masse salariale ni dégrader la qualité du conseil ?\nL’automatisation offre une solution à ce défi. Toutefois, dans un secteur où l’humain et la\nréassurance (“l’esprit Surf Shop”) sont les premiers critères d’achat, une automatisation\nclassique, fondée sur des formulaires web impersonnels, peine toutefois à convaincre.\nNotre problématique est la suivante : Comment qualifier et automatiser le flux de\nprospection entrant issu des marketplaces (LeBonCoin), afin d’optimiser la rentabilité du\ntemps commercial, tout en maintenant l’exigence de conseil ultra-personnalisé requise\ndans le marché de niche BtoC ? Pour répondre à cette question, ce mémoire s’articulera\nen trois parties. Dans un premier temps, nous réaliserons une analyse stratégique\ncomplète de The Ridery afin de comprendre son business model, son environnement\n(PESTEL, SWOT) et son mix marketing. Dans un second temps, nous mènerons une\nrecherche d’informations empirique et quantitative, croisant les données e-commerce de\nl’entreprise et des enquêtes terrains (collaborateurs et clients) pour chiffrer l’inefficience\ndu modèle téléphonique actuel. Enfin, la troisième partie sera consacrée à nos\npréconisations et à un plan d’actions détaillé, proposant l’implémentation innovante\nd’une Intelligence Artificielle Vocale couplée à une téléphonie cloud (Aircall) et au CMS\nShopify, pour qualifier instantanément les prospects sans sacrifier le lien humain."
+    },
+    {
+      "page": 8,
+      "text": "PARTIE 1 : PRÉSENTATION DE L’ENTREPRISE ET\nSYNTHÈSE DES DIAGNOSTICS EXTERNES ET\nINTERNES\n1. LE GROUPE ET L’ENTREPRISE : THE RIDERY\n1.1 Historique, genèse et fondateurs\nL’entreprise The Ridery est née en juin 2019 d’une vision commune de deux étudiants\nde l’EDHEC Business School, Axel De Jessé et Lucas Jacquier. Passionnés par les\nsports de glisse, ils ont identifié lors de leur cursus un paradoxe frappant sur le marché\ndes sports nautiques (kitesurf, planche à voile, puis wingfoil). Si la demande pour ces\nsports de plein air est forte, les barrières à l’entrée le sont tout autant. L’achat d’un\néquipement neuf représente un investissement conséquent (souvent supérieur à 2500 €\npour un pack complet), l’encombrement pose un problème logistique majeur pour les\ncitadins, et l’obsolescence rapide du matériel (avec des innovations annuelles des\nmarques) crée une forte frustration chez les pratiquants. Dès la fin de leurs études, les\nfondateurs ont donc décidé d’importer dans le nautisme un modèle économique qui a\nrévolutionné d’autres secteurs (comme le ski ou l’automobile) : l’économie de la\nfonctionnalité et de l’usage. La société, fondée sous le statut de SARL, a débuté ses\nopérations à Paris, ciblant stratégiquement une clientèle urbaine CSP+ souhaitant\ns’évader le week-end sans subir les contraintes logistiques et financières de la propriété.\n\n1.2 Mission, Vision et Valeurs\nLa Mission : La mission fondamentale de The Ridery est de démocratiser l’accès aux\nsports de glisse nautique. L’entreprise s’efforce de rendre ces pratiques plus flexibles,\nplus abordables et plus simples sur le plan logistique. La Vision : The Ridery ambitionne\nde devenir le leader européen de la location de matériel de kitesurf et de wingfoil, ainsi\nque le principal acteur de la seconde main reconditionnée, tout en bâtissant une\ncommunauté soudée de passionnés. L’objectif à long terme est de franchiser le modèle\npour le déployer sur les côtes européennes et les DOM-TOM. Les Valeurs et\nl’engagement RSE : L’éco-responsabilité est au cœur de l’ADN de l’entreprise. En\npromouvant la location et le marché de l’occasion, The Ridery allonge considérablement\nla durée de vie des équipements, luttant ainsi contre la surconsommation dans une\nindustrie particulièrement polluante (néoprène, carbone, résines plastiques). Des actions\nconcrètes soutiennent cette valeur : * Mobilité douce : Utilisation de vans électriques"
+    },
+    {
+      "page": 9,
+      "text": "pour les déplacements événementiels et logistiques entre les boutiques. * Économie\ncirculaire : Partenariat avec l’association “Les Voiles de Mada” (recyclage des voiles de\nkitesurf usagées pour équiper les pêcheurs malgaches à but non lucratif). Pour inciter\nles clients à recycler, un bon d’achat de 10€ est offert pour chaque article usagé déposé.\n* Réduction des déchets : Réutilisation systématique des cartons reçus par les\nfournisseurs pour l’expédition de nos propres commandes e-commerce. * Choix des\npartenaires : Sélection de marques partenaires engagées, telles que Patagonia pour le\ntextile ou Saint-Jacques pour les combinaisons locales.\n\n1.3 Les activités principales et les produits\nThe Ridery s’est rapidement diversifiée pour offrir une prestation complète à 360 degrés,\ns’adressant aux pratiquants à tous les stades de leur progression. * Le Kitesurf : Sport\nhistorique de l’entreprise, attirant des passionnés réguliers. Bien que très populaire,\nc’est une discipline qui nécessite beaucoup de place et des conditions très spécifiques. *\nLe Wingfoil : Discipline plus récente (créée vers 2019), elle remplace progressivement la\nplanche à voile. Son très faible encombrement et sa polyvalence (praticable sur lac, mer\ncalme ou vagues) en font le moteur de croissance actuel de The Ridery. Pour ces\nsports, The Ridery propose :\n\n1. La location (Courte et Longue Durée) : L’innovation majeure. L’entreprise achète du\nmatériel neuf aux grandes marques et le loue. La courte durée (journée, semaine) cible\nles besoins ponctuels des voyageurs. La location longue durée (abonnement / leasing)\ns’adresse aux réguliers voulant du matériel récent sans l’acheter.\n2. La vente de matériel d’occasion reconditionné : Après amortissement locatif, le\nmatériel est inspecté, révisé (garantie de 6 mois) puis revendu sur le marché de\nl’occasion. C’est le pilier de la rentabilité.\n3. La vente de matériel neuf : Distribution d’équipements neufs en tant que “Surf Shop”\npremium.\n4. Le service de réparation : Réparation via un réseau de prestataires qualifiés pour\nprolonger la durée de vie du matériel (Suivi via Google Sheets partagés avec les\nateliers).\n5. L’événementiel : Organisation de “Kite Camps”, sessions tests, afterworks pour\nfédérer la communauté."
+    },
+    {
+      "page": 10,
+      "text": "1.4 Implantation et organisation géographique\n ● Paris : Le berceau historique. Ciblage des citadins CSP+, gestion du e-commerce\n et de l’expédition nationale.\n ● Marseille : Emplacement stratégique face aux spots méditerranéens avec la\n présence du Mistral (vent favorable). Fort trafic local et afflux de touristes\n internationaux, notamment amplifié par les JO 2024.\n ● Hyères : Ouvert récemment, c’est le bassin historique du kitesurf en France,\n permettant d’étendre le maillage territorial dans le Sud et de capter la clientèle\n estivale de la Côte d’Azur.\n\n1.5 Analyse du Modèle Économique : Le Business Model Canvas (BMC)\n ● Segments de clients :\n ● Les locaux passionnés : Résidents de Marseille/Hyères pratiquant régulièrement,\n informés et exigeants.\n ● Les familles et amateurs occasionnels : Cherchent des activités ludiques et\n sécurisées le week-end ou pendant les vacances.\n ● Les touristes internationaux : Attirés par le sud de la France et les événements\n nautiques.\n ● La clientèle “voyage” : Citadins louant du matériel compact (ex: planches\n gonflables) pour un départ en avion.\n ● Proposition de valeur : Flexibilité totale (fin de la contrainte de propriété),\n accessibilité financière, accès permanent à du matériel premium/sécurisé, et\n démarche éco-responsable forte.\n ● Canaux de distribution : Réseau omnicanal avec 3 boutiques physiques (Retail)\n très bien aménagées, et une plateforme E-commerce (Shopify) pour la vente et la\n réservation en ligne.\n ● Relation client : Personnalisée et experte (l’équipe est composée de pratiquants),\n forte approche communautaire (clubs, tests).\n ● Activités clés : Achats et négociations fournisseurs, logistique complexe (Shopify\n + Lokki + Expéditions Chronopost/Géodis), acquisition de trafic en ligne,\n maintenance.\n ● Ressources clés : Le parc de matériel varié et récent (nécessitant un gros BFR),\n une équipe d’experts passionnés (faible turnover), l’écosystème digital (Shopify,\n Lokki, Stripe pour les prélèvements et cautions).\n ● Partenaires clés : Fournisseurs majeurs (Duotone, F-One, Core), réparateurs\n indépendants (Spirit of Wave, Kite Repair), associations locales.\n ● Structure des coûts : Achat initial de matériel très coûteux, coûts de location des\n baux commerciaux, salaires, coûts logistiques, marketing digital."
+    },
+    {
+      "page": 11,
+      "text": "● Flux de revenus : Revenus récurrents (Locations), ventes directes (Neuf/\n Occasion). Les données financières montrent une trajectoire significative : 595\n 000€ en 2021, 780 000€ en 2023. L’objectif 2024 est de 1,2M€ à 1,5M€, porté\n par une marge importante de 85% sur l’activité de location, contre 30% sur la\n vente.\n\n1.6 Le Marketing Mix de The Ridery (Les 7P)\nAfin de détailler la stratégie opérationnelle de The Ridery sur son marché, l’analyse du\nmarketing mix étendu (7P) est pertinente :\n\n1. Produit (Product) : Une offre hybride mêlant biens physiques (Matériel neuf, Occasion\nreconditionnée garantie 6 mois) et services immatériels (Location courte/longue durée,\nRéparation, Événementiel). La profondeur de gamme est forte, couvrant tous les\nniveaux de pratique.\n\n2. Prix (Price) : Une stratégie de pénétration par l’accessibilité. La location longue durée\nlève la barrière du prix d’achat initial. L’occasion permet de toucher les budgets\nrestreints, tout en maintenant des marges élevées grâce à l’amortissement préalable en\nlocation.\n\n3. Distribution (Place) : Stratégie “Phygitale”. Trois boutiques stratégiques (Paris,\nMarseille, Hyères) combinées à une puissante interface e-commerce Shopify et un\nsystème de réservation Lokki. L’entreprise agit également “hors-les-murs” avec ses vans\nlors des événements.\n\n4. Communication (Promotion) : Essentiellement digitale. Utilisation massive\nd’Instagram, de partenariats avec des influenceurs locaux, et de campagnes SEO/SEA.\nLa communication est axée sur l’appartenance à la communauté et l’éco-responsabilité.\n\n5. Personnel (People) : Un avantage concurrentiel majeur. L’équipe est composée de\nconseillers passionnés et eux-mêmes pratiquants. Cela assure un conseil technique\nd’expert, très rassurant pour le client, et garantit un turnover très faible au sein des\neffectifs.\n\n6. Processus (Process) : Fortement digitalisés. L’utilisation d’ERP, de Shopify et de\nLokki permet d’assurer une gestion en temps réel des stocks. Le processus de devis et\nde prise de caution via Stripe est automatisé pour sécuriser les transactions.\n\n7. Preuves matérielles (Physical Evidence) : L’aménagement soigné des boutiques, la\npropreté du matériel loué (vérifié après chaque sortie), et les garanties écrites sur\nl’occasion agissent comme des éléments de réassurance indispensables dans un sport\nà risque."
+    },
+    {
+      "page": 12,
+      "text": "1.7 Brief sur la stratégie d’acquisition client actuelle\nDans la continuité de l’analyse du mix marketing, il convient d’examiner la stratégie\nd’acquisition client actuelle de The Ridery. Historiquement, la croissance de l’entreprise\ns’est faite de manière organique, portée par le bouche-à-oreille au sein d’une\ncommunauté de niche très connectée, et par le trafic physique (“Drive to store”) généré\npar les excellents emplacements de ses boutiques. Sur le plan numérique, la stratégie\nd’acquisition s’est d’abord concentrée sur le référencement naturel (SEO) et la présence\nsur les réseaux sociaux (Instagram en tête) via du contenu organique montrant les\néquipements et les événements. Aujourd’hui, face à des objectifs de croissance\nambitieux, l’entreprise investit sur des leviers payants (SEA via Google Ads pour capter\nl’intention transactionnelle, et Social Ads via Meta pour créer le besoin). Les\nmarketplaces gratuites comme LeBonCoin sont également fréquemment utilisées pour\npublier le catalogue d’occasion. Cependant, l’acquisition client sur le digital souffre d’un\nmanque d’automatisation (qualification des leads chronophage au téléphone) et de\ndifficultés à convertir directement le trafic web vers l’offre d’abonnement longue durée,\ndont le processus d’achat (engagement financier sur plusieurs mois) exige beaucoup\nplus de réassurance qu’un achat classique."
+    },
+    {
+      "page": 13,
+      "text": "2. DIAGNOSTIC STRATÉGIQUE DE L’ENVIRONNEMENT\nAfin de cerner les dynamiques du marché européen du kitesurf et wingfoil (évalué à 1,5\nmilliard d’euros en 2023), une analyse macro et micro-environnementale s’impose.\n\n2.1 Analyse Macro-environnementale (Modèle PESTEL)\n\n1. Politique :\nLes normes de sécurité pour les sports extrêmes sont strictes. The Ridery doit s’assurer\nde la parfaite conformité de son matériel pour éviter toute mise en cause légale. Par\nailleurs, les politiques touristiques, particulièrement à Marseille avec les JO de 2024\n(+18% de tourisme), créent un afflux de clientèle internationale. Les subventions pour la\ntransition écologique aident l’entreprise (aides à l’achat de vans électriques).\n\n2. Économique :\nLe marché mondial est porteur : le Kitesurf est estimé à 1,05 milliard USD en 2024\n(+6,76% de croissance annuelle selon Business Research Insights) et le Wingfoil\nexplose à 444 millions USD (+8,05% selon The Market Intelligence). En Europe,\nl’inflation persistante impacte néanmoins les coûts logistiques (importations, matières\npremières) et contracte le pouvoir d’achat des ménages. Cette conjoncture favorise\nparadoxalement The Ridery : l’achat sec d’un matériel (2500€) devient dissuasif,\nrendant l’offre de location ultra-compétitive.\n\n3. Socioculturel :\nOn observe une popularité croissante des sports de glisse, portée par une recherche de\nreconnexion à la nature. De plus, les consommateurs se tournent de plus en plus vers\nl’économie de la fonctionnalité (« l’usage plutôt que la propriété »). Cet intérêt croissant\npour des pratiques éco-responsables place The Ridery en phase avec les nouvelles\nattentes du marché.\n\n4. Technologique :\nL’innovation est fulgurante (nouveaux matériaux comme la fibre de carbone ou l’Aluula,\nallègement des structures). Cette course à la nouveauté crée une forte obsolescence\nperçue. La réponse de The Ridery par la location permet au client d’avoir toujours le\ndernier équipement. Sur le plan interne, la digitalisation (ERP, CRM, Shopify) est le pilier\nde la viabilité du modèle d’affaires."
+    },
+    {
+      "page": 14,
+      "text": "5. Environnemental :\nLe réchauffement climatique et la variabilité des conditions météorologiques (absence\nde vent) constituent des risques majeurs pour une activité fortement saisonnière et\nmétéo-dépendante. Face à ces enjeux, The Ridery s’inscrit dans une démarche de\nsobriété en limitant la surconsommation, ce qui renforce son positionnement d’acteur\néco-responsable sur son marché.\n\n6. Légal :\nLes réglementations douanières (taxes d’importation) fluctuent. Localement, les\nrestrictions de navigation (interdictions de décollage d’ailes de kite sur les plages l’été)\nobligent les pratiquants à se déplacer, justifiant le besoin de matériel facilement\ntransportable, ou pénalisant l’acquisition de nouveaux pratiquants sur certaines zones.\n\n\n\n2.2 Analyse Micro-environnementale (Les 5 Forces de Porter)\n\n1. Menace des nouveaux entrants (Faible à Modérée) :\nBien que le marché soit en croissance, le ticket d’entrée est prohibitif. Financer un parc\nde matériel locatif de haute technologie demande des investissements colossaux. De\nplus, l’expertise requise pour conseiller sur ces produits et la difficulté d’obtenir de bons\nemplacements commerciaux protègent The Ridery.\n\n2. Pouvoir de négociation des fournisseurs (Modéré) :\nLe marché est dominé par des marques mondialement réputées (Duotone, F-One,\nEleveight). Elles imposent souvent des tarifs et des conditions de paiement stricts. The\nRidery contourne cette pression en diversifiant ses partenariats et en augmentant ses\nvolumes d’achat, ce qui lui confère plus de poids dans la négociation.\n\n3. Pouvoir de négociation des clients (Modéré à Fort) :\nLa clientèle est volatile, surinformée et très sensible au prix (particulièrement à\nMarseille). Les comparateurs en ligne et les marketplaces (LeBonCoin, Facebook)\ndonnent le pouvoir aux clients. Cependant, The Ridery contrebalance ce pouvoir par la\nfidélisation, grâce à une expérience communautaire en boutique qui ne se trouve pas\nsur internet."
+    },
+    {
+      "page": 15,
+      "text": "4. Produits de substitution (Faible) :\nLes sensations uniques de la glisse nautique sont difficilement remplaçables. Les coûts\nde changement pour le client (apprendre un nouveau sport, acheter de nouveaux\néquipements terrestres) limitent fortement l’évasion de la clientèle vers d’autres loisirs.\n\n5. Intensité concurrentielle (Faible sur le segment hybride) :\nSi les surf shops traditionnels (Flysurf, GlissEvolution) ou les écoles de kitesurf sont\nnombreux, aucun ne possède la profondeur du modèle économique de The Ridery\n(combinant location longue durée, seconde main garantie, et vente). La concurrence est\ndonc indirecte, conférant à The Ridery un positionnement différenciant et un avantage\nconcurrentiel marqué sur sa zone de chalandise.\n\n\n\n2.3 Diagnostic Interne de The Ridery\n2.3.1 Analyse du portefeuille d’activités (Matrice BCG)\n\nL’utilisation de la matrice du Boston Consulting Group (BCG) illustre les leviers de\ncroissance : * Produits Étoiles (Stars) : La location saisonnière sur matériel premium.\nTrès forte demande estivale, c’est le moteur du chiffre d’affaires et de l’acquisition de\nparts de marché. * Générateurs de Trésorerie (Cash Cows) : La vente de matériel\nreconditionné. Marché stable et forte demande pour des prix abordables. Génère le flux\nde trésorerie principal (marges consolidées). * Produits Dilemmes (Question Marks) : La\nlocation longue durée / Abonnement. C’est l’avenir de l’entreprise pour lisser la\nsaisonnalité. Le potentiel est immense mais l’évangélisation du marché requiert de\nlourds investissements marketing. * Produits Déclinants (Dogs) : Le service de\nréparation. Faible rentabilité financière et logistique lourde, mais conservé pour générer\ndu trafic en boutique.\n\n\n\n\n2.3.2 Synthèse du Diagnostic : La Matrice SWOT"
+    },
+    {
+      "page": 16,
+      "text": "Aspects Positifs Aspects Négatifs\nOrigine Interne FORCES (Strengths)• FAIBLESSES\n Modèle Économique : (Weaknesses)• Météo-\n Unique, hautement rentable dépendance : Activité\n et diversifié.• Notoriété : corrélée aux prévisions de\n Acteur local de premier vent.• Saisonnalité : Chiffre\n plan, image de marque d’affaires concentré sur la\n forte (éco-responsabilité).• période printanière et\n Ressources matérielles : estivale.• Structure\n Parc premium, adapté à Financière : Coûts de\n tous les niveaux de conformité et Besoin en\n pratique.• Équipe : Fonds de Roulement (BFR)\n Expertise technique pointue élevés pour l’acquisition\n et fidélisation des des stocks.• Logistique\n collaborateurs.• interne : Centralisation\n Omnicanalité : Synergie complexe des flux de\n performante entre le réseau marchandises sur 3 sites\n physique (Retail) et digital. physiques.• Coûts\n d’acquisition digitaux :\n Difficiles à optimiser face à\n des prospects aux budgets\n contraints.\nOrigine Externe OPPORTUNITÉS MENACES (Threats)•\n (Opportunities)• Concurrence : Risque de\n Dynamique de marché : Le réplication du modèle\n Wingfoil connaît une forte hybride par de grands\n expansion mondiale.• distributeurs.•\n Expansion Géographique : Fournisseurs : Risque de\n Potentiel d’ouverture de hausse des prix d’achat du\n franchises et de matériel neuf.• Conjoncture\n développement dans les économique : L’inflation\n DOM-TOM.• Digitalisation : pourrait réduire le budget\n Nouvelles opportunités pour alloué aux loisirs par les\n optimiser l’acquisition en ménages.• Législation :\n ligne (CRM, Intelligence Renforcement possible des\n Artificielle).• Évolution des restrictions d’accès aux\n comportements : zones maritimes et\n Avènement de l’économie littorales.\n de la fonctionnalité et de\n l’usage."
+    },
+    {
+      "page": 17,
+      "text": "2.3.3 Synthèse stratégique : Le SWOT Croisé (BMC, PESTEL, Porter)\n\nAfin de dépasser le simple état des lieux, le croisement des facteurs internes (BMC,\nSWOT) et externes (PESTEL, 5 Forces de Porter) permet de dégager quatre axes\nstratégiques concrets :\n\nAxe stratégique Combinaison SWOT / Orientations\n PESTEL / Porter opérationnelles pour The\n Ridery\n\nStratégie Offensive Expertise technique + Accélérer la conversion\n(Forces + Opportunités) Omnicanalité (Shopify / 3 vers la location longue\n boutiques) × Essor du durée (LLD) et capitaliser\n Wingfoil (+8,05 %) et sur le modèle hybride pour\n économie de l’usage. préparer le déploiement en\n franchise (côtes\n européennes, DOM-TOM).\n\nStratégie de Coûts d’acquisition Déployer une pré-\nContournement digitaux & saturation qualification vocale\n(Faiblesses + téléphonique × automatisée (Aircall + IA +\nOpportunités) Digitalisation et outils d’IA / n8n + Shopify) sur les\n automatisation. leads LeBonCoin afin de\n libérer du temps\n commercial et optimiser la\n rentabilité.\n\nStratégie Défensive Communauté fidèle Valoriser la réassurance\n(Forces + Menaces) (« esprit Surf Shop ») & humaine et\n occasion garantie 6 mois × l’accompagnement sur-\n Pouvoir de négociation mesure pour justifier le\n des clients, inflation et positionnement prix face\n concurrence. aux plateformes\n généralistes et aux grands\n distributeurs.\n\nStratégie de Couverture BFR élevé, logistique Lisser la trésorerie et la\n(Faiblesses + Menaces) multi-sites & météo- saisonnalité grâce aux\n dépendance × Hausse des revenus récurrents de\n tarifs fournisseurs et l’abonnement LLD et\n restrictions littorales. optimiser la rotation des"
+    },
+    {
+      "page": 18,
+      "text": "stocks via des outils\n connectés en temps réel.\n\n\n\n\n3. BILAN DE COMPÉTENCES ET PRÉSENTATION DE MES\nMISSIONS\nAvant de définir la problématique découlant de ce diagnostic, il convient d’exposer la\nréalité opérationnelle de mon poste au sein de la structure.\n\n3.1 Ma place dans l’organisation (Hiérarchie)\nEn tant que Développeur Commercial et Responsable Marketing (en apprentissage pour\nune durée d’un an), j’évolue au sein de la boutique de Marseille. The Ridery étant une\nstartup dynamique, la polyvalence y est vitale. Je suis directement rattaché au\nresponsable des opérations commerciales, et je travaille en interaction permanente avec\nl’équipe de vente physique et le service logistique centralisé.\n\n3.2 Mes missions et compétences développées\nMes missions couvrent un large spectre d’activités, illustrant la transversalité de\nl’acquisition numérique et du commerce :"
+    },
+    {
+      "page": 19,
+      "text": "1. Gestion et optimisation e-commerce (Shopify & Web) : Mise à jour quotidienne du\ncatalogue produits, création de fiches produits SEO-friendly, et modifications\nstructurelles du site web pour améliorer l’expérience utilisateur (UX/UI).\n2. Création technologique de solutions internes (API Shopify en temps réel) :\nConception et développement d’outils internes pour rationaliser notre écosystème\nlogiciel. Création de solutions de remplacement pour la gestion de la réputation en ligne,\nla gestion des réservations de location et l’administration des cours. L’ensemble est\nconnecté et automatisé en temps réel via l’API Shopify.\n3. Marketing digital & Communication (Acquisition & Rétention) : Gestion des réseaux\nsociaux et création de contenus. Orchestration des newsletters et intégration d’outils\ncommunautaires. Pilotage des campagnes multicanales (e-mailing, campagnes SMS,\ndiffusions WhatsApp) pour renforcer la fidélisation.\n4. Développement de l’activité commerciale (Vente & Conseil) : Accueil physique et\ntéléphonique des clients. Analyse de leurs besoins techniques pour les orienter vers la\nlocation, le neuf ou l’occasion. Facturation et encaissement.\n5. Logistique, Gestion des locations et SAV : Administration logistique. Gestion des\nexpéditions quotidiennes via nos prestataires, suivi des retours et traitement des litiges.\n\nBilan des compétences acquises : Cette expérience m’a permis de développer une\ndouble compétence rare sur le marché : d’une part, une maîtrise technique avancée\n(développement d’outils métiers interconnectés via l’API Shopify, automatisation de flux,\nmarketing multicanal) ; d’autre part, une solide pratique commerciale terrain (conseil\ntechnique en boutique et par téléphone, gestion de projet, adaptabilité). C’est\nprécisément cette double casquette — technique et commerciale — qui m’a permis\nd’identifier le point de friction sur les appels entrants et de concevoir l’architecture\nd’automatisation présentée dans ce mémoire.\n\n\n\n4. LA PROBLÉMATIQUE ET RÉFLEXIONS THÉORIQUES\nL’analyse de l’environnement concurrentiel (section 2) croisée avec la réalité de mon\nquotidien commercial (section 3) met en lumière un point de friction opérationnel\ncritique. The Ridery utilise très efficacement les marketplaces, notamment LeBonCoin,\ncomme levier d’acquisition gratuit (ou à bas coût) en y publiant des annonces pour notre\nmatériel d’occasion. Cependant, cette stratégie génère un trafic entrant non qualifié\nchronophage. De nombreux prospects téléphonent pour obtenir des renseignements\ntechniques, mais disposent d’un budget insuffisant, ou s’informent sans intention d’achat\nimmédiate. Ce flux d’appels constant mobilise de façon excessive le temps de l’équipe\ncommerciale. Ces interruptions perturbent le traitement des expéditions e-commerce et"
+    },
+    {
+      "page": 20,
+      "text": "réduisent le temps alloué au conseil qualitatif pour la clientèle présente physiquement\nen boutique. Le retour sur investissement (ROI) de ces appels s’avère particulièrement\nfaible. C’est ce qui m’amène à soulever la problématique suivante, qui met en lumière\nun paradoxe stratégique : “Comment qualifier et automatiser le flux de prospection\nentrant issu des marketplaces (LeBonCoin) grâce à l’Intelligence Artificielle, afin\nd’optimiser le temps commercial, tout en maintenant l’exigence de conseil ultra-\npersonnalisé requise dans un marché de niche BtoC ?”\n\n4.1 Réflexions théoriques sur la problématique\nPour résoudre cette problématique, mon plan d’action (qui sera détaillé dans la Partie 3\ndu mémoire) reposera sur l’implémentation d’une solution d’automatisation\ntechnologique qui ne sacrifie pas la relation humaine. L’idée centrale est de connecter\nnotre téléphonie (ex: Aircall) à une Intelligence Artificielle de transcription vocale. L’IA\nanalysera l’appel pour en extraire les variables clés du client (poids, taille, niveau,\nbudget) via API, et déclenchera l’envoi automatisé d’une proposition commerciale sur-\nmesure (ex: un équipement complet directement généré depuis Shopify). L’enjeu majeur\nest que ce livrable automatisé restitue pleinement la qualité et la précision d’un conseil\nd’expert personnalisé. Cette approche s’appuie sur plusieurs concepts théoriques\nétudiés lors de mon cursus :\n\n1. Le paradoxe de la relation client en BtoC de niche : Dans le nautisme, le client\nn’achète pas qu’un produit, il achète l’expertise et la réassurance d’un spécialiste.\nAutomatiser de manière impersonnelle le traitement des prospects via de simples\nchatbots textuels risquerait de dégrader la valeur perçue de la marque. La théorie du\nPhygital et du commerce conversationnel démontre que la technologie doit agir comme\nun “copilote” invisible, structurant l’information pour que le client reçoive un conseil\nperçu comme humain et personnalisé.\n\n2. L’Intelligence Artificielle (IA) et l’Hyper-personnalisation : L’interconnexion par API\nentre la téléphonie, une IA de transcription vocale (Speech-to-Text) et un outil de\ngénération de devis répond directement à un objectif d’efficience opérationnelle. Cela\npermet de répondre à la contradiction du BtoC moderne : offrir un conseil individualisé\ntout en traitant des volumes importants. Le prospect recevra une proposition\ncommerciale adaptée à sa morphologie et à son niveau, reproduisant la qualité du\nconseil d’un conseiller physique.\n\n3. Le Lead Scoring et la rentabilité du temps commercial : En libérant l’équipe de vente\ndu traitement manuel des prospects non qualifiés, l’automatisation permet de réallouer\nle temps humain vers les opportunités à forte valeur ajoutée (location longue durée,\nachat de matériel neuf premium). C’est l’application directe des principes d’optimisation\ndu temps appliqués à la force de vente."
+    },
+    {
+      "page": 21,
+      "text": "C’est armé de cette problématique forte, alliant innovation technologique et exigence du\nconseil en BtoC, que je détaillerai la recherche d’informations, la faisabilité et les\nretombées de ce projet dans la partie suivante."
+    },
+    {
+      "page": 22,
+      "text": "SOURCES ET BIBLIOGRAPHIE DE LA PARTIE 1\n ● Données Financières et Internes :\n ● Business Deck The Ridery (2024).\n ● Mémoire de pratique professionnelle A. Caruso (2024) - Données internes The\n Ridery.\n ● Données de Marché et Études sectorielles :\n ● The Market Intelligence : “Analyse du marché pour le wingfoil” (2024).\n ● Verified Market Reports : “Wind Foil Market Report” (2024).\n ● Business Research Insights : “Analyse du marché pour le kitesurf” (2024).\n ● Outils Théoriques et Méthodologiques :\n ● Osterwalder, A., & Pigneur, Y. (2010). Business Model Generation. John Wiley &\n Sons.\n ● Porter, M. E. (1979). How Competitive Forces Shape Strategy. Harvard Business\n Review.\n ● Hammer, M. (1990). Reengineering Work: Don’t Automate, Obliterate. Harvard\n Business Review."
+    },
+    {
+      "page": 23,
+      "text": "PARTIE 2 : RECHERCHE D’INFORMATIONS ET\nJUSTIFICATION DU PROJET\nL’analyse stratégique menée dans la Partie 1 a mis en lumière un paradoxe au sein de\nThe Ridery : l’entreprise bénéficie d’une croissance soutenue et d’un modèle\néconomique performant, mais sa force de vente est freinée par des tâches\nchronophages à faible valeur ajoutée, notamment la gestion des prospects issus des\nmarketplaces. Cette partie démontre la nécessité d’automatiser cette prospection via\nl’Intelligence Artificielle.\n\n1. MÉTHODOLOGIE DE RECHERCHE D’INFORMATIONS\nPour valider l’hypothèse selon laquelle le temps commercial est actuellement mal alloué\net que l’acquisition via les marketplaces nécessite une refonte technologique, j’ai adopté\nune démarche de recherche hybride, mêlant l’analyse quantitative de nos bases de\ndonnées (Shopify) et une double étude qualitative (sondage collaborateurs et sondage\nclients impliquant 250 répondants).\n\n1.1 L’analyse quantitative : L’extraction des données Shopify via API\nPour objectiver le comportement d’achat de nos clients, je me suis appuyé sur\nl’extraction directe des données de notre plateforme e-commerce (Shopify) via des\nrequêtes API GraphQL. L’analyse d’un échantillon de commandes récentes permet de\ntirer un constat sur l’hétérogénéité des paniers moyens. Par exemple, sur les dernières\ntransactions enregistrées en pleine saison, nous observons une grande disparité : * Des\npaniers à montant restreint (ex : 49,99€ ou 164,50€) correspondant généralement à des\naccessoires, des locations de très courte durée ou des éléments de réparation. * Des\npaniers à forte valeur ajoutée (ex : 3128,60€) correspondant à la vente d’équipements\ncomplets. Ce constat illustre une réalité centrale du commerce spécialisé : la rentabilité\nvarie fortement selon les profils d’acheteurs, alors que le temps de conseil technique\nsollicité reste souvent comparable.\n\n1.2 L’analyse qualitative interne : L’enquête collaborateurs\nPour compléter ces données avec la réalité du terrain, j’ai diffusé un questionnaire\ninterne exhaustif à notre équipe de vente. L’objectif était d’évaluer objectivement leur\ncharge de travail et la répartition de leur temps. Les résultats indiquent qu’une majorité\n(60%) de l’équipe déclare passer entre 25% et 50% de sa journée au téléphone.\nL’intégralité de l’équipe (100%) identifie la plateforme LeBonCoin comme étant la source\nprincipale des appels non qualifiés. De plus, 100% de l’équipe estime que le système de\ntéléphonie actuel devrait être modernisé avec des outils de suivi plus performants."
+    },
+    {
+      "page": 24,
+      "text": "1.3 L’analyse qualitative externe : L’enquête clients (BtoC)\nPour s’assurer que la solution envisagée soit véritablement orientée client, une vaste\nenquête a été menée auprès de 250 prospects et clients de The Ridery. L’objectif :\ncomprendre leurs attentes réelles lors d’un contact téléphonique et leur niveau\nd’acceptation face aux nouvelles technologies de qualification.\n\n2. RÉSULTATS ET DIAGNOSTIC OPÉRATIONNEL : LE COÛT\nDE LA PROSPECTION\nCroiser ces données permet de dresser un diagnostic sur l’inefficacité partielle de notre\ntunnel de conversion actuel.\n\n2.1 Le traitement des prospects aux budgets contraints\nLes résultats de l’enquête interne mettent en lumière plusieurs points d’amélioration\nopérationnels : * Le temps alloué et la répétitivité : Pour 60% des collaborateurs, un\nappel issu des annonces d’occasion dure entre 15 et 30 minutes. Le prospect cherche\nfréquemment à négocier les tarifs. Cette répétition pèse sur l’équipe : 80 % des\nconseillers jugent leur argumentaire très répétitif, ce qui génère une charge de travail\nimportante. * La concentration des flux d’appels : Les appels de demande d’informations\nnon qualifiées surviennent majoritairement entre 12h et 14h, une plage horaire\nstratégique où l’accueil physique en boutique devrait être privilégié. * Le motif de non-\nconversion : Les contraintes budgétaires des appelants constituent le motif principal\nd’échec de la vente, souvent constaté après un long échange technique.\n\nComme l’illustre la Figure 1 ci-dessous, les données de l’enquête BtoC (Annexe 3)\nconfirment cette réalité budgétaire : près de la moitié des répondants (47,2 %)\nconsacrent moins de 1 500 € par an à leur matériel (7,6 % moins de 500 € et 39,6 %\nentre 500 € et 1 500 €), alors qu’un équipement neuf complet dépasse souvent 2 500 €.\nSeuls 12,0 % disposent d’un budget supérieur à 3 000 €. Ce décalage explique les\nnégociations fréquentes au téléphone et justifie une orientation rapide vers l’occasion\nreconditionnée ou la location longue durée (LLD)."
+    },
+    {
+      "page": 25,
+      "text": "Figure 1:\nRépartition du budget annuel de la clientèle BtoC\n\n ● Les limites des formulaires web : L’ensemble de l’équipe (100%) estime que\n l’instauration d’un formulaire de pré-qualification écrit sur le site pourrait\n dissuader les clients potentiels, en raison d’une préférence marquée pour\n l’échange direct. Ce constat souligne l’intérêt d’une solution conversationnelle\n fluide.\n\n2.2 Le paradoxe de l’attente client : “Conseil Expert” vs “Immédiateté”\nL’enquête BtoC révèle deux attentes paradoxales : * Le besoin d’expertise : Pour 46,4 %\ndes répondants, le critère d’achat prioritaire est la qualité du conseil et de la\ncompatibilité technique, devant le positionnement tarifaire (32,4 %) et l’éco-\nresponsabilité (15,2 %).\n\n\n\n\n Figure 2: Le\nbesoin d’expertise technique prime sur le prix"
+    },
+    {
+      "page": 26,
+      "text": "● Les freins liés aux plateformes de seconde main : Ce besoin de réassurance est\n renforcé sur les marketplaces. Les principaux freins à l’achat sur ces canaux sont\n la crainte d’un défaut non déclaré (46,0 %), le manque d’interaction humaine\n (31,6 %) et le risque d’inadéquation technique (19,2 %).\n\n\n\n\n Figure 3: Les\nfreins psychologiques à l’achat sur les marketplaces\n\n ● L’exigence de rapidité : Le consommateur souhaite des réponses rapides. 54,4 %\n des clients souhaitent recevoir une proposition chiffrée dans l’heure suivant leur\n appel, et 35,2 % dans la demi-journée. De plus, 73,6 % estiment qu’une réactivité\n accrue, permise par des outils numériques, renforce leur confiance envers la\n marque.\n\n\n\n\n Figure 4:\nL’exigence de réactivité absolue d’immédiateté"
+    },
+    {
+      "page": 27,
+      "text": "Figure 5 : L’exigence\n\n\n\n\n Figure 6 : La\nréactivité digitale corrélée à la confiance d’acceptation d’une IA sous condition de\nvalidation humaine\n\n2.3 L’acceptation de la technologie comme relais de croissance\nL’étude a également évalué l’acceptation d’une pré-qualification par assistant vocal\nautomatisé par nos clients. * L’acceptation technologique encadrée : À la question de\nsavoir s’ils accepteraient une pré-qualification par assistant vocal générant une\nrecommandation de matériel adaptée à leur profil, 32,4 % se déclarent tout à fait\nfavorables, et 46,8 % y sont favorables sous réserve d’une validation finale par un\nexpert humain."
+    },
+    {
+      "page": 28,
+      "text": "Figure 7 : Niveau\n\nLa Figure 7 met ainsi en évidence un plébiscite pour l’IA « assistée » : 79,2 % des\nrépondants acceptent une recommandation algorithmique, mais près de la moitié (46,8\n%) exigent qu’un expert humain valide la proposition finale, contre seulement 20,8 % qui\nrefusent toute automatisation.\n\n ● L’importance de l’incarnation : 83,2 % des sondés estiment essentiel de\n conserver un lien personnalisé, par exemple en connaissant le nom du conseiller\n qui suit leur dossier, afin de maintenir l’esprit “Surf Shop”.\n\n2.4 L’impact sur la performance commerciale\nTraiter manuellement l’ensemble des appels entrants représente un coût d’opportunité\nimportant : un conseiller mobilisé sur un long appel d’information ne peut pas\naccompagner simultanément des clients à plus forte valeur ajoutée. L’enquête interne\nrévèle que 80% de l’équipe considère avoir déjà manqué des opportunités de conseil\napprofondi en boutique en raison de la gestion d’appels téléphoniques prolongés."
+    },
+    {
+      "page": 29,
+      "text": "3. VALIDATION DE L’HYPOTHÈSE ET SOLUTION\nL’analyse montre que la force de vente joue aujourd’hui un rôle de premier filtre, au\ndétriment de la valorisation de son expertise technique. Le cahier des charges de la\nsolution cible se définit par trois impératifs :\n\n1. Maintenir un canal conversationnel fluide (éviter les formulaires bloquants).\n2. Préserver l’expertise humaine en bout de chaîne pour la validation technique.\n3. Fournir à l’équipe commerciale des outils de pré-qualification et de transcription\nperformants.\n\nL’hypothèse stratégique validée s’oriente donc vers l’intégration d’une solution\nd’Intelligence Artificielle Vocale, couplée à une téléphonie IP (Aircall). Ce système\nprendrait en charge le premier niveau d’interaction pour recueillir les données\ntechniques et budgétaires clés, et préparerait une proposition commerciale\npersonnalisée avant de transmettre le dossier à un conseiller technique humain pour la\nfinalisation."
+    },
+    {
+      "page": 30,
+      "text": "PARTIE 3 : PRÉCONISATIONS ET PLAN\nD’ACTIONS\nLe diagnostic a démontré la nécessité d’optimiser le temps alloué à la prospection non\nqualifiée. Cette dernière partie détaille le plan d’actions opérationnel, technique et\nfinancier pour déployer un système de pré-qualification par Intelligence Artificielle\nVocale.\n\n1. DÉFINITION DE L’ARCHITECTURE TECHNOLOGIQUE\nLa solution proposée s’articule autour d’une architecture technologique interconnectée.\n\n1.1 Le socle de communication : Aircall (Téléphonie Cloud)\nLa première étape consiste à moderniser l’infrastructure en adoptant une solution de\ntéléphonie Cloud orientée intégration, comme Aircall. Aircall permet de configurer un\nServeur Vocal Interactif (SVI) performant et surtout de déclencher des événements\ninformatiques (Webhooks) lors des interactions téléphoniques, facilitant ainsi\nl’intégration avec d’autres systèmes.\n\n1.2 Le moteur d’Intelligence Artificielle : Transcription et traitement\nsémantique\nPour assurer un échange vocal fluide en temps réel (latence inférieure à la seconde)\ntout en préservant un ton chaleureux fidèle à l’esprit « Surf Shop », la solution retenue\nrepose sur la plateforme ElevenLabs Conversational AI, dimensionnée pour un volume\nconfortable de 1 800 minutes d’appels par mois (soit 30 heures de conversation,\néquivalant à environ 600 à 900 appels de 2 à 3 minutes), via le forfait Pro (99 $/mois, 1\n238 minutes incluses) complété par 562 minutes en dépassement tarifé (0,08 $/min),\npour un total d’environ 134 €/mois (143,96 $), connectée à Aircall et couplée au modèle\nde langage français Mistral AI :\n\n* 1. La reconnaissance vocale (Speech-to-Text / STT) : Intégrée nativement dans\nElevenLabs Conversational AI, elle transcrit instantanément la parole du prospect en\ntexte, y compris le vocabulaire technique des sports nautiques.\n\n* 2. L’analyse sémantique et le pilotage conversationnel (LLM) : Le modèle français\nMistral AI (hébergé en Europe, sans rétention de données) mène la conversation de\nfaçon naturelle et extrait les trois critères métier indispensables au devis : le poids du\npratiquant, son niveau d’expérience et son enveloppe budgétaire (coût d’environ 15 € à\n25 €/mois sur ce volume de 1 800 minutes)."
+    },
+    {
+      "page": 31,
+      "text": "* 3. La synthèse vocale (Text-to-Speech / TTS) : Le moteur vocal ElevenLabs restitue\nles réponses en français avec une intonation humaine et chaleureuse, évitant l’effet\n« robot » des serveurs vocaux classiques.\n\n1.3 L’intégration E-commerce : L’automatisation avec Shopify\nUne fois les critères clés identifiés, une plateforme d’automatisation (telle que n8n) fera\nle lien avec l’API GraphQL de Shopify. Le système consultera les disponibilités en temps\nréel, composera une proposition d’équipement adaptée aux critères définis et générera\nun panier personnalisé prêt à être validé.\n\n\n\n\n2. LE WORKFLOW OPÉRATIONNEL : LE PARCOURS D’UN\nAPPEL\nLe workflow est le suivant :\n\n1. L’appel entrant et le routage intelligent : Un numéro Aircall dédié est utilisé\nexclusivement sur les annonces LeBonCoin (le numéro historique de la boutique reste\ndirect). De plus, dès la réception de l’appel (Webhook Aircall), n8n vérifie si le numéro\nappelant correspond déjà à un client enregistré dans Shopify : si c’est le cas, l’appel\ncourt-circuite l’IA et est transféré directement à un conseiller, préservant l’expérience\n« Surf Shop » des clients fidèles.\n2. L’accueil automatisé : L’assistant vocal qualifie brièvement le besoin technique\n(niveau, gabarit, attentes).\n3. Le recueil des critères budgétaires : L’assistant évalue l’enveloppe budgétaire du\nprospect.\n4. L’orientation intelligente :\n* Si les critères budgétaires ne correspondent pas à une offre matérielle complète\nsécurisée, l'assistant propose des alternatives adaptées (ex: location longue durée ou\nenvois d'offres ciblées). Le temps du conseiller est ainsi préservé.\n* Si les critères sont validés, l'assistant prépare la proposition commerciale et transfère\nl'appel à l'équipe."
+    },
+    {
+      "page": 32,
+      "text": "5. La transition vers l’expertise humaine : L’appel est transmis au conseiller commercial,\naccompagné d’une fiche de synthèse instantanée affichant le profil du client et la pré-\nsélection matérielle. Le conseiller peut alors se concentrer exclusivement sur son\nexpertise technique et la validation de la vente.\n\n\n\n3. PLAN DE DÉPLOIEMENT ET CONDUITE DU CHANGEMENT\nL’intégration de ce nouveau processus doit s’accompagner d’une démarche\nd’accompagnement rigoureuse pour garantir l’adhésion de l’équipe commerciale.\n\n3.1 Calendrier de mise en œuvre\n ● Mois 1 (Intégration technique) : Paramétrage du système de téléphonie Cloud,\n interfaçage avec les outils d’automatisation et le CMS, et configuration des\n protocoles d’interaction vocale.\n ● Mois 2 (Phase de test) : Période d’observation (“shadowing”) où le système\n analyse les appels en arrière-plan sans intervention directe, afin d’entraîner les\n modèles de reconnaissance et de valider la pertinence des propositions\n générées.\n ● Mois 3 (Déploiement progressif) : Lancement pilote sur un périmètre défini,\n accompagné de sessions de formation pour les collaborateurs concernés.\n\n3.2 Conduite du changement\nL’adhésion des équipes repose sur la perception de l’outil non comme un substitut, mais\ncomme un assistant d’optimisation de leur temps de travail. La réduction anticipée du\nvolume d’appels non qualifiés devrait rapidement démontrer la valeur ajoutée du\nsystème, permettant aux conseillers de se recentrer sur les tâches à forte valeur ajoutée\ncommerciale.\n\n\n\n4. MODÉLISATION FINANCIÈRE ET R.O.I\n4.1 Coûts d’implémentation (OPEX mensuel)\nL’architecture logicielle retenue (modèle SaaS) limite les investissements initiaux lourds\net repose sur des coûts de fonctionnement maîtrisés :\n\n* Licences téléphonie Cloud (Aircall) : 30 € à 50 € par utilisateur/mois, soit 120 € à 200\n€/mois pour une équipe de 4 conseillers (incluant le numéro dédié LeBonCoin)."
+    },
+    {
+      "page": 33,
+      "text": "* Plateforme d’automatisation (n8n Cloud EU Starter) : 20 € à 24 €/mois pour 2 500\nexécutions/mois avec hébergement des flux en Europe (ou VPS européen dédié à ~15\n€/mois).\n\n* Consommation IA vocale (ElevenLabs Conversational AI Pro + dépassement pour 1\n800 min/mois + Mistral AI) : Environ 149 € à 159 €/mois (soit pour ElevenLabs : forfait\nPro à 99 $ pour 1 238 min + 562 min en dépassement à 0,08 $/min = 44,96 $, soit\n143,96 $/mois ≈ 134 €/mois au taux de change de ~0,93 €/USD ; auxquels s’ajoutent 15\n€ à 25 €/mois de tokens API Mistral AI), soit une moyenne d’environ 154 €/mois.\n\n* Budget opérationnel total estimé : Entre 289 € et 383 €/mois (120 € à 200 € Aircall +\n20 € à 24 € n8n + 134 € ElevenLabs + 15 € à 25 € Mistral AI), soit une moyenne\nmathématique de 336 €/mois arrondie à 340 €/mois (~4 080 €/an) pour 1 800 minutes/\nmois, sans investissement matériel initial lourd.\n\n4.2 Gains de productivité et R.O.I attendu\nLe ROI repose sur un gain de temps. En récupérant le temps précédemment consacré\naux appels informatifs prolongés, la force de vente peut accroître son taux d’accueil en\nboutique physique et intensifier le suivi des prospects qualifiés. Ce gain de productivité\npermet d’améliorer le taux de transformation et de consacrer davantage de temps à la\npromotion d’offres stratégiques, comme la location longue durée.\n\n4.2.1 Comparatif : Full Automatisation vs Recrutement d’un(e) secrétaire à\ntemps plein\nPour évaluer la pertinence financière du projet, il convient de comparer cette\narchitecture automatisée à l’alternative humaine classique : l’embauche d’un(e)\nsecrétaire ou assistant(e) commercial(e) dédié(e) au filtrage des appels. Sur le plan\norganisationnel, le recours à un(e) alternant(e) ou stagiaire n’est pas viable pour ce\nbesoin précis : les appels issus de LeBonCoin arrivent tous les jours de la semaine,\nnotamment sur le pic de 12h–14h et en haute saison. Le rythme école/entreprise d’un\nalternant laisserait plusieurs jours sans couverture, recréant immédiatement le goulot\nd’étranglement en boutique. Une présence continue à temps plein (35h/semaine en\nCDI) serait donc indispensable.\n\nOr, même rémunéré(e) au SMIC (1 897,35 € brut mensuel sur une base 35h en 2026),\nun(e) salarié(e) à temps plein coûte réellement à l’employeur entre 1 970 € et 2 050 €/\nmois (moyenne de ~2 010 €/mois, soit ~24 120 €/an). Ce « SMIC chargé » se\ndécompose ainsi : 1 897,35 € de salaire brut + environ 70 € à 110 € de cotisations\npatronales restantes (les ~813 € de cotisations patronales brutes, soit ~42,9 %, étant\nramenés à ce niveau grâce à l’allègement maximal de la Réduction Générale / RGDU) +\n30 € à 50 € de frais employeur obligatoires (part patronale mutuelle min. 50 %,"
+    },
+    {
+      "page": 34,
+      "text": "prévoyance, médecine du travail). À ce coût salarial direct s’ajoutent des coûts cachés\net une perte de temps considérable : le temps consacré au recrutement (rédaction de\nl’offre, tri des CV, entretiens), le temps de formation technique (un profil administratif ne\nmaîtrise pas le vocabulaire du kitesurf ni la compatibilité poids/vent/matériel, ce qui\nmobiliserait nos conseillers experts pendant plusieurs semaines), ainsi que les limites\nopérationnelles inhérentes à un poste humain (traitement d’un seul appel à la fois, 5\nsemaines de congés payés, absences et risque de turnover). À l’inverse, la solution full\nautomatisée (289 € à 383 €/mois, soit ~340 €/mois en moyenne) revient environ 6 fois\nmoins cher (~20 000 € d’économie annuelle directe : 24 120 € - 4 080 € = 20 040 €),\ntout en absorbant les appels simultanés 24h/24 et 7j/7.\n\nCritère de comparaison Recrutement Secrétaire Full Automatisation\n (Temps plein, SMIC) (Aircall + n8n + IA)\n\nCoût mensuel direct ~1 970 € à 2 050 €/mois 289 € à 383 €/mois (~340\n (brut + charges patronales) €/mois en moyenne)\n\nCoût annuel direct ~23 640 € à 24 600 €/an ~3 468 € à 4 596 €/an\n (économie ~20 000 €/an)\n\nTemps de recrutement & Élevé (annonces, Nul (déploiement\nintégration entretiens, gestion RH) technique en 1 à 3 mois)\n\nFormation technique Longue : mobilise les Paramétrage initial du\nmétier vendeurs experts sur prompt et du catalogue\n plusieurs semaines Shopify\n\nCapacité & disponibilité 35h/semaine, 1 appel à la 24h/24, 7j/7, appels\n fois, congés & absences simultanés illimités (pics\n 12h–14h)\n\nRisque de turnover Présent (nécessite de Nul (système pérenne et\n relancer recrutement + documenté dans n8n)\n formation)\n\n\n\n\n4.2.2 Seuil de rentabilité et projection de R.O.I (à partir des marges\ninternes)\nBien que nous ne disposions pas du bilan comptable détaillé de l’entreprise pour\ncalculer un coût horaire chargé exact par vendeur, les indicateurs financiers connus\n(taux de marge issus du Business Model Canvas et paniers moyens extraits de Shopify)"
+    },
+    {
+      "page": 35,
+      "text": "permettent de chiffrer le seuil de rentabilité (point mort) du projet sur une base moyenne\nd’OPEX de 340 €/mois (fourchette de 289 € à 383 €/mois pour 1 800 min/mois) :\n\n* Sur l’activité Vente (taux de marge de 30 %) : pour couvrir 340 €/mois de coût logiciel,\nil suffit de générer 1 133 € de chiffre d’affaires additionnel par mois (340 € / 0,30). Au\nregard d’un équipement complet vendu entre 2 500 € et 3 128,60 € (données Shopify),\nune seule vente supplémentaire sauvée tous les 2,5 mois couvre l’essentiel du coût\nannuel du dispositif (~4 080 €/an).\n\n* Sur l’activité Location / LLD (taux de marge de 85 %) : le point mort tombe à 400 € de\nrevenus locatifs additionnels par mois (340 € / 0,85), soit l’équivalent de 4 abonnements\nmensuels supplémentaires obtenus grâce à la réorientation des prospects à budget\ncontraint.\n\n* Gains financiers directs liés à la rétention des clients (ventes sauvées + conversions\nLLD) et calcul de l’amortissement : Au-delà de l’économie salariale, la rentabilité réelle\ndu projet provient du chiffre d’affaires qui n’est plus perdu. L’enquête interne a montré\nque 80 % de l’équipe manque des opportunités en boutique à cause des appels\nprolongés, et que 47,2 % des prospects disposent d’un budget inférieur à 1 500 €. Sur\nla base des marges du BMC (30 % sur la vente, 85 % sur la location), chaque vente\nsauvée de 2 000 € à 3 000 € génère 600 € à 900 € de marge brute, et chaque\nabonnement LLD à 100 €/mois génère 85 € de marge brute mensuelle récurrente. Le\ndétail des trois scénarios ci-dessous est calculé comme suit : (1) Scénario Prudent : (2\n000 € × 30 %) + (2 × 100 € × 85 %) = 600 € + 170 € = 770 € de marge brute, soit 770 € -\n340 € OPEX = +430 €/mois net (amorti dès le 1er mois) ; (2) Scénario Réaliste : (5 000\n€ × 30 %) + (5 × 100 € × 85 %) = 1 500 € + 425 € = 1 925 € de marge brute, soit +1 585\n€/mois net (amortissement : 340 € / 1 925 € × 30 jours ≈ 5,3 jours par mois) ; (3) Haute\nSaison : (10 000 € × 30 %) + (10 × 100 € × 85 %) = 3 000 € + 850 € = 3 850 € de marge\nbrute, soit +3 510 €/mois net (amortissement : 340 € / 3 850 € × 30 jours ≈ 2,6 jours par\nmois).\n\nScénario Clients Marge brute Gain net Amortisseme\nmensuel récupérés / générée (après 340 € nt (Payback)\n mois OPEX)\n\nScénario 1 vente ~770 €/mois +430 €/mois Immédiat (< 1\nPrudent boutique (600 € + 170 €) (+5 160 €/an) mois dès le\n sauvée (2 000 lancement)\n €) + 2 LLD\n (100 €/mois)"
+    },
+    {
+      "page": 36,
+      "text": "Scénario 2 ventes ~1 925 €/mois +1 585 €/mois Amorti en ~5\nRéaliste boutique (1 500 € + 425 (+19 020 €/an) jours d’activité\n sauvées (5 €) par mois\n 000 €) + 5 LLD\n (100 €/mois)\n\nHaute Saison 4 ventes ~3 850 €/mois +3 510 €/mois Amorti dès les\n(juin–août) boutique (3 000 € + 850 3 premiers\n sauvées (10 €) jours du mois\n 000 €) + 10\n LLD (100 €/\n mois)\n\n\n\n\n Figure 8 : Comparatif des coûts mensuels et projection de rentabilité nette (OPEX vs\n Marge récupérée)\n\n4.3 Pilotage de la performance : Les KPIs retenus et leur justification\nPour mesurer objectivement le succès du déploiement et piloter le ROI dans la durée,\ncinq indicateurs clés de performance (KPIs) ont été sélectionnés en lien direct avec\nnotre problématique :\n\nKPI retenu Objectif cible Pourquoi cet indicateur ?\n (Lien avec la\n problématique)"
+    },
+    {
+      "page": 37,
+      "text": "Temps moyen passé au -50 % à -70 % dès le 3e Mesure directement la\ntéléphone sur les appels mois libération du temps\nnon qualifiés commercial pour l’accueil\n des clients en boutique et\n les ventes complexes.\n\nTaux de qualification > 80 % des appels Vérifie que l’IA vocale et\nautomatique complète entrants LeBonCoin n8n extraient bien les\n variables clés (budget,\n poids, niveau) sans\n nécessiter de rappel\n manuel.\n\nDélai d’envoi de la < 5 minutes après la fin de Répond à l’exigence\nproposition chiffrée l’appel d’immédiateté révélée par\n l’enquête BtoC (54,4 %\n attendent une réponse\n dans l’heure ; 73,6 % y\n associent la confiance).\n\nTaux de conversion des Maintien ou hausse (+10 Valide que l’automatisation\nleads LeBonCoin (devis % sur la LLD) oriente efficacement les\n→ vente ou LLD) petits budgets vers\n l’occasion adaptée ou\n l’abonnement LLD sans\n perte commerciale.\n\nSatisfaction client post- CSAT ≥ 4,5 / 5 Garantit que la technologie\nappel (CSAT) & taux de agit comme un copilote\ntransfert humain fluide tout en préservant la\n réassurance et « l’esprit\n Surf Shop ».\n\n\n\n\n5. LIMITES ET RISQUES DU PROJET\nLe déploiement de solutions d’automatisation implique d’anticiper plusieurs défis :"
+    },
+    {
+      "page": 38,
+      "text": "1. La terminologie spécifique : Le vocabulaire technique des sports nautiques nécessite\nun apprentissage précis par le modèle de reconnaissance vocale.\n2. La flexibilité des requêtes : Pour les demandes atypiques ou multiples, le système\ndoit inclure une option de transfert immédiat et fluide vers un interlocuteur humain.\n3. Conformité RGPD sans déshumaniser l’accueil : Pour respecter la transparence\nexigée par le RGPD et l’AI Act sans tomber dans un message juridique froid ou un\nserveur vocal « tapez 0 » contraire à l’esprit Surf Shop, l’assistant se présente lui-même\nde manière naturelle et chaleureuse dès le début de l’échange (ex. : « Bonjour,\nbienvenue chez The Ridery ! Je suis l’assistant de l’équipe, je note juste deux ou trois\ninfos sur votre pratique pour vous préparer le bon matériel, ou je vous passe un\nconseiller si vous préférez »). En arrière-plan, la conformité repose sur les contrats de\nsous-traitance RGPD (DPA) des outils utilisés (Aircall, n8n, API IA sans réentraînement\nsur les données clients) et sur une durée de conservation limitée des fiches prospects\ndans Shopify (3 ans maximum après le dernier contact, conformément aux règles CNIL).\n\n\n\n\nCONCLUSION GÉNÉRALE\nCette analyse montre que The Ridery a atteint un stade de développement où la\nrationalisation de ses processus d’acquisition devient indispensable pour soutenir sa\nrentabilité. Notre diagnostic, appuyé par des données opérationnelles et par une double\nenquête terrain, a mis en évidence le coût d’opportunité généré par le traitement manuel\ndes prospects non qualifiés. Le temps commercial, ressource stratégique de l’entreprise,\ndoit être prioritairement alloué au conseil spécialisé et à la conclusion de ventes à forte\nvaleur ajoutée. La problématique de ce mémoire consistait à concilier l’automatisation\nde la pré-qualification des prospects et le maintien du haut niveau d’expertise humaine\nattendu dans ce secteur de niche. La solution préconisée, alliant téléphonie Cloud et\nIntelligence Artificielle conversationnelle, répond à cette exigence. En confiant le recueil\ninitial des critères budgétaires et techniques à un assistant technologique, The Ridery\npeut optimiser son flux entrant tout en garantissant un relais humain efficace et qualitatif.\nAu-delà de l’optimisation financière, ce projet vise à revaloriser le cœur de métier de\nl’équipe commerciale : l’expertise technique et la relation de confiance avec le\npratiquant. L’intégration mesurée et ciblée de ces outils technologiques constitue ainsi\nun véritable levier d’excellence opérationnelle au service de la stratégie omnicanale de\nl’entreprise."
+    },
+    {
+      "page": 39,
+      "text": "CONCLUSION PERSONNELLE\nCette année d’alternance chez The Ridery a été une étape déterminante dans mon\nparcours professionnel et personnel. Au-delà des solides compétences techniques\nacquises en gestion de projet, en marketing digital et en commerce spécialisé, elle a\nconforté mon envie d’indépendance, de défis et de découvertes. Pour la suite de mon\nparcours, deux perspectives principales s’offrent à moi : partir réaliser un Programme\nVacances-Travail (PVT) au Canada afin de vivre une expérience professionnelle et\nculturelle à l’étranger, ou préparer et passer les concours de la fonction publique. Quelle\nque soit la voie retenue, cette année de formation m’aura donné la rigueur et l’ouverture\nnécessaires pour aborder ces nouveaux projets avec confiance."
+    },
+    {
+      "page": 40,
+      "text": "BIBLIOGRAPHIE & WEBOGRAPHIE\nOUVRAGES & CONCEPTS ACADÉMIQUES\n\n ●\n 1. Kotler, P., Keller, K. L., Manceau, D. (2015). Marketing Management.\n Pearson Education.\n ●\n 2. Porter, M. E. (1982). Choix stratégiques et concurrence. Economica.\n ●\n 3. Osterwalder, A., & Pigneur, Y. (2011). Business Model Generation. John\n Wiley & Sons.\n\nRESSOURCES NUMÉRIQUES & TECHNOLOGIQUES\n\n ●\n 4. Aircall - Documentation Officielle : Comment intégrer la téléphonie Cloud\n aux outils métiers via API. www.aircall.io\n ●\n 5. Shopify Developer Documentation : Utilisation de l’API GraphQL pour la\n génération de checkouts automatisés. shopify.dev\n ●\n 6. openai.comElevenLabs Conversational AI & Mistral AI : Documentation\n technique sur les agents vocaux temps réel et le traitement sémantique\n par LLM (elevenlabs.io / docs.mistral.ai).\nn8n Documentation Officielle : Orchestration de workflows par Webhooks et intégration\nd’API e-commerce (docs.n8n.io).\n\nARTICLES ET ÉTUDES DE MARCHÉ (Glisse Nautique)\n\n ●\n 7. Fédération Française de Vol Libre (FFVL) / Kitesurf : Rapports annuels sur\n la croissance du nombre de licenciés et l’émergence de la pratique du\n Wingfoil en France.\n ●\n 8. Études e-commerce BtoC : L’impact du temps de réponse sur le taux de\n conversion dans le retail d’équipements sportifs premium."
+    },
+    {
+      "page": 41,
+      "text": "ANNEXES\n\nANNEXE 1 : ENTRETIEN AVEC LUCAS JACQUIER\n(Fondateur de The Ridery)\nDate : 15 Septembre 2026 | Durée : ~8 minutes\n\nSujet : Vision stratégique, rentabilité commerciale, gestion du flux téléphonique et\nautomatisation.\n\nKévin : Bonjour Lucas, merci de prendre quelques minutes pour cet échange dans le\ncadre de mon mémoire. Avec le recul sur cette année écoulée à Marseille et sur nos\ntrois boutiques, comment décrirais-tu la dynamique actuelle de The Ridery ?\n\nLucas Jacquier : Bonjour Kévin. On est sur une très belle dynamique de croissance,\nnotamment portée par le wingfoil et par l’engouement autour de la location longue\ndurée. Le modèle hybride — boutique physique, e-commerce sur Shopify et parc locatif\n— fonctionne vraiment bien. Les clients comprennent de plus en plus l’intérêt de ne pas\nimmobiliser 2 500 ou 3 000 € dans du matériel neuf qui décote vite.\n\nKévin : Justement, avec cette croissance, quel est selon toi le principal frein\nopérationnel à notre rentabilité aujourd’hui ?\n\nLucas Jacquier : Paradoxalement, notre principal frein, c’est notre propre volume de\ntrafic entrant. On a réussi à générer beaucoup de visibilité, notamment en publiant notre\ncatalogue d’occasion sur LeBonCoin. Sauf que notre équipe de vente est physiquement\nlimitée. Sur Marseille ou Hyères, je vois nos conseillers passer des heures au téléphone\navec des prospects qui sont juste en phase de prise d’information très large, parfois\nsans aucun budget adapté.\n\nKévin : Tu peux me donner un exemple concret de ce que ça coûte sur une journée\ntype en boutique ?\n\nLucas Jacquier : C’est très simple : entre 12h et 14h, c’est le moment où pas mal de\npratiquants appellent pendant leur pause déjeuner, et c’est aussi le créneau où des\nclients passent en boutique. Si deux vendeurs sont bloqués chacun 20 ou 25 minutes\nau téléphone pour expliquer les bases du wingfoil à quelqu’un qui veut un pack complet\nà 400 €, pendant ce temps-là, un client prêt à acheter ou à s’abonner en boutique\nattend, ou finit par repartir. Et puis il y a tout le travail de fond — les expéditions Shopify,\nla préparation des locations — qui prend du retard."
+    },
+    {
+      "page": 42,
+      "text": "Kévin : Pourquoi continuer à publier sur LeBonCoin si ça génère autant de trafic peu\nqualifié ?\n\nLucas Jacquier : Parce que l’occasion reconditionnée est le pilier de notre rentabilité.\nQuand on amortit une aile ou un foil en location pendant une saison et qu’on le revend\nensuite garanti 6 mois, il faut que ça tourne vite pour financer le renouvellement du parc.\nLeBonCoin reste un canal d’acquisition gratuit et massif qu’on ne peut pas couper. Le\nproblème n’est pas LeBonCoin, c’est la manière dont on filtre ces appels.\n\nKévin : Est-ce qu’on pourrait envisager de supprimer le numéro de téléphone sur les\nannonces et d’imposer un formulaire écrit sur le site ?\n\nLucas Jacquier : Très difficilement. L’ADN de The Ridery, c’est « l’esprit Surf Shop » et\nl’expertise technique. Dans nos sports, il y a une vraie notion de sécurité et de\ncompatibilité : un client ne peut pas choisir sa surface d’aile ou son volume de planche\nau hasard. Un formulaire web froid va casser la réassurance et faire chuter notre taux\nde conversion face à des pure players. Les clients veulent de la réactivité et un échange\nvocal.\n\nKévin : Et si on recrutait une personne dédiée au secrétariat téléphonique pour faire ce\npremier tri ?\n\nLucas Jacquier : Financièrement, ce n’est pas tenable pour une structure de notre\ntaille. Un temps plein au SMIC, avec les charges, ça coûte autour de 2 000 € par mois,\nsans compter le temps qu’il faudrait pour former quelqu’un à la technicité du kitesurf et\ndu wingfoil. Et un alternant ne serait pas là tous les jours de la semaine pour absorber\nles appels du midi ou du samedi.\n\nKévin : C’est pour ça que j’étudie une piste d’automatisation : coupler une téléphonie\ncloud comme Aircall à une IA vocale conversationnelle et à n8n pour interroger notre\nstock Shopify. Comment vois-tu ça en tant que dirigeant ?\n\nLucas Jacquier : Sur le papier, c’est exactement ce qu’il nous faut, à condition que ce\nsoit bien exécuté. Si l’assistant vocal arrive à poser les trois ou quatre questions de\nbase — le poids, le niveau, la discipline, le budget — de manière fluide, et à préparer\nune pré-sélection cohérente depuis Shopify avant de passer la main au vendeur, le gain\nde temps serait énorme.\n\nKévin : Et pour les prospects dont le budget est vraiment trop bas pour l’achat ?\n\nLucas Jacquier : C’est là que l’outil devient intelligent : au lieu qu’un vendeur passe 20\nminutes à dire non ou à négocier, l’outil peut immédiatement orienter la personne vers\nnotre offre de location longue durée ou lui envoyer par lien une sélection d’occasion\nadaptée à son enveloppe. Ça transforme un appel « perdu » en opportunité\ncommerciale."
+    },
+    {
+      "page": 43,
+      "text": "Kévin : Quelles seraient tes conditions impératives pour valider ce déploiement en\nproduction ?\n\nLucas Jacquier : Deux conditions. La première, c’est la maîtrise budgétaire : il faut que\nl’outil reste dans une enveloppe SaaS légère, autour de quelques centaines d’euros par\nmois maximum. La seconde, c’est que nos clients fidèles ne se sentent jamais face à un\nmur robotique. Il faut que le conseiller humain reste celui qui valide la recommandation\ntechnique finale et que l’expérience perçue reste chaleureuse et professionnelle.\n\nKévin : Merci beaucoup Lucas pour ta transparence et ton temps, ça va m’aider à\nstructurer toute la partie opérationnelle du mémoire.\n\nLucas Jacquier : Avec plaisir Kévin, bon courage pour la rédaction et on suit la phase\nde test de près.\n\n\nANNEXE 2 : ENTRETIEN AVEC KÉVIN BRIGANT\n(Client BtoC Premium)\nProfil : Client régulier réalisant des commandes d’équipements techniques complets\n(Kitesurf & Wingfoil).\n\nDate : 20 Septembre 2026 | Durée : ~7 minutes | Sujet : Attentes en matière de conseil,\nréactivité et acceptation technologique.\n\nKévin (Auteur) : Salut Kévin, merci d’avoir accepté cet entretien pour mon mémoire de\nfin d’études. Tu es client chez The Ridery depuis un moment : qu’est-ce qui te fait venir\nchez nous plutôt que d’acheter directement sur une grosse plateforme e-commerce\ngénéraliste ou entre particuliers ?\n\nKévin Brigant : Salut Kévin. Honnêtement, c’est clairement l’expertise technique et la\nconfiance. Quand tu mets plus de 2 000 € dans un pack de wingfoil ou de kite, tu\nn’achètes pas juste un prix. Tu veux être sûr que le mât, le fuselage, l’aile avant et la\nplanche vont être parfaitement adaptés à ton gabarit et à ton niveau de progression. Sur\nLeBonCoin entre particuliers, tu as toujours la peur du vice caché ou de te tromper de\nmatos.\n\nKévin (Auteur) : Et quand tu achètes à distance sans passer en boutique, quel est ton\nprincipal point de vigilance ?\n\nKévin Brigant : C’est la disponibilité et la réactivité de l’interlocuteur. Souvent, je me\ndécide sur un coup de tête quand je vois les prévisions de vent pour le week-end. Si\nj’appelle entre midi et deux pour une question technique précise et que la ligne sonne"
+    },
+    {
+      "page": 44,
+      "text": "occupée pendant 20 minutes ou qu’on ne me rappelle que le lendemain, ça peut\nclairement me freiner et me faire aller voir ailleurs.\n\nKévin (Auteur) : Dans quel délai tu estimes qu’il faut recevoir une proposition chiffrée\nou un devis après un appel ?\n\nKévin Brigant : Idéalement dans l’heure, ou au pire dans la demi-journée. Aujourd’hui,\nquand tu as déjà regardé des tests sur YouTube et parlé avec tes potes sur le spot, tu\nveux juste qu’un pro te confirme le bon montage et t’envoie le panier prêt à payer\nrapidement.\n\nKévin (Auteur) : Justement, si tu appelais sur une annonce et qu’au lieu de tomber sur\nune messagerie saturée, un assistant vocal te posait rapidement les questions de base\n— ton poids, ton niveau, ton budget — pour te générer tout de suite une proposition\nadaptée, comment réagirais-tu ?\n\nKévin Brigant : Franchement, si c’est fluide et que ça m’évite d’attendre 30 minutes au\ntéléphone, je trouve ça plutôt malin. Surtout si derrière j’ai une proposition cohérente\nimmédiatement. Après, soyons clairs : je ne veux pas parler à un robot pendant dix\nminutes si ma question est hyper pointue.\n\nKévin (Auteur) : Et sur la confiance envers cette recommandation générée par\nl’algorithme, est-ce que tu validerais la commande directement ?\n\nKévin Brigant : Pour des accessoires simples ou un premier dégrossissage, oui, sans\nproblème. Mais pour un pack complet technique, j’ai quand même besoin de savoir\nqu’un conseiller de l’équipe — quelqu’un dont je connais le prénom et qui navigue — a\njeté un œil et validé la compatibilité finale avant que je sorte la carte bleue. C’est ce qui\nfait « l’esprit Surf Shop ».\n\nKévin (Auteur) : Tu préférerais ça plutôt que de remplir un formulaire écrit sur le site\ninternet ?\n\nKévin Brigant : Ah oui, complètement. Les formulaires à rallonge sur les sites web, je\nne les remplis jamais, j’ai l’impression que ça part dans le vide et qu’on va me répondre\ntrois jours plus tard par un mail automatique. Le téléphone reste beaucoup plus direct et\nrassurant.\n\nKévin (Auteur) : Dernière question : on développe beaucoup la location longue durée\npar abonnement. En tant que client régulier qui renouvelle son matériel, qu’est-ce que tu\nen penses ?\n\nKévin Brigant : C’est un concept super attractif, surtout en wingfoil où le matériel\névolue énormément chaque année. Ça évite de perdre du temps à revendre ses\nanciennes ailes sur LeBonCoin et de devoir sortir 2 500 € d’un coup. Si on me le"
+    },
+    {
+      "page": 45,
+      "text": "propose au bon moment avec des chiffres clairs, c’est clairement une option que je\nregarde.\n\nKévin (Auteur) : Top, merci beaucoup Kévin pour tes retours hyper concrets, c’est\nexactement ce dont j’avais besoin !\n\nKévin Brigant : Avec plaisir, à bientôt sur l’eau !\n\n\nANNEXE 3 : RÉSULTATS AGRÉGÉS DU\nSONDAGE (DONNÉES CHIFFRÉES)\nQuel est votre niveau de\npratique actuel en Kitesurf\nou Wingfoil ? Nombre %\nIntermédiaire 113 45.2%\nDébutant 75 30.0%\nExpert 62 24.8%\nÀ quelle fréquence Nombre %\nrenouvelez-vous ou\nchangez-vous votre\nmatériel nautique ?\n:— :— :—\nTous les 2/3 ans 91 36.4%\nTous les ans 84 33.6%\nJe loue uniquement 45 18.0%\nTous les 6 mois 30 12.0%\nQuel budget annuel moyen Nombre %\nconsacrez-vous à la\npratique (matériel) ?\n:— :— :—\nEntre 1500€ et 3000€ 102 40.8%\nEntre 500€ et 1500€ 99 39.6%\nPlus de 3000€ 30 12.0%\nMoins de 500€ 19 7.6%\nLors de l’achat ou de la Nombre %\nlocation, quel est votre\ncritère principal ?"
+    },
+    {
+      "page": 46,
+      "text": "Quel est votre niveau de\npratique actuel en Kitesurf\nou Wingfoil ? Nombre %\n:— :— :—\nLe conseil et la 116 46.4%\ncompatibilité technique\nLe positionnement tarifaire 81 32.4%\nL’éco-responsabilité 38 15.2%\nL’état du matériel 15 6.0%\nAvant d’appeler, quelle est Nombre %\nvotre source d’information\nprincipale ?\n:— :— :—\nAmis pratiquants 112 44.8%\nPlateformes vidéos / Tests 87 34.8%\nen ligne\nForums de passionnés 28 11.2%\nAttente du conseil vendeur 23 9.2%\nexclusif\nQuel canal préférez-vous Nombre %\npour une demande de\nconseil technique ?\n:— :— :—\nAppel téléphonique direct 132 52.8%\nMessagerie instantanée 81 32.4%\n(WhatsApp / SMS)\nE-mail 23 9.2%\nFormulaire web 14 5.6%\nSous quel délai attendez- Nombre %\nvous de recevoir une\nproposition chiffrée ?\n:— :— :—\nImmédiatement (dans 136 54.4%\nl’heure)\nDans la demi-journée 88 35.2%"
+    },
+    {
+      "page": 47,
+      "text": "Quel est votre niveau de\npratique actuel en Kitesurf\nou Wingfoil ? Nombre %\nSous 24h 26 10.4%\nL’engagement éco- Nombre %\nresponsable est-il un critère\ndécisif d’achat ?\n:— :— :—\nC’est un argument valorisé, 150 60.0%\nmais non exclusif\nOui, c’est un critère 82 32.8%\ndéterminant\nNon, le critère budgétaire 18 7.2%\nprime\nQu’est-ce qui vous freine à Nombre %\nacheter sur des plateformes\nde seconde main ?\n:— :— :—\nCrainte d’un défaut non 115 46.0%\ndéclaré\nManque d’interaction 79 31.6%\nhumaine\nRisque d’inadéquation 48 19.2%\ntechnique\nComplexité des 8 3.2%\ntransactions\nAccepteriez-vous une pré- Nombre %\nqualification par assistant\nvocal générant une\nproposition adaptée ?\n:— :— :—\nOui, sous réserve d’une 117 46.8%\nvalidation technique\nhumaine\nOui, tout à fait 81 32.4%"
+    },
+    {
+      "page": 48,
+      "text": "Quel est votre niveau de\npratique actuel en Kitesurf\nou Wingfoil ? Nombre %\nNon, préférence pour un 52 20.8%\ntraitement 100% humain\nEst-il important de Nombre %\nconnaître l’identité du\nconseiller à distance ?\n:— :— :—\nOui, c’est un gage de 208 83.2%\nréassurance (esprit Surf\nShop)\nNon, seule la pertinence 42 16.8%\ntechnique compte\nSeriez-vous intéressé(e) Nombre %\npar un abonnement de\nlocation longue durée ?\n:— :— :—\nOui, pour la flexibilité 97 38.8%\nd’usage\nPotentiellement, après 94 37.6%\nexplications détaillées\nNon, préférence pour la 59 23.6%\npropriété\nUne réactivité accrue Nombre %\n(technologique) renforce-t-\nelle votre confiance ?\n:— :— :—\nOui 184 73.6%\nIndifférent 36 14.4%\nNon 30 12.0%\nQuel est le principal axe Nombre %\nd’amélioration des\nmagasins spécialisés\nactuels ?\n:— :— :—"
+    },
+    {
+      "page": 49,
+      "text": "Quel est votre niveau de\npratique actuel en Kitesurf\nou Wingfoil ? Nombre %\nManque d’offres de 65 26.0%\nseconde main garanties\nDéfaut d’objectivité dans le 62 24.8%\nconseil matériel\nDifficulté à joindre un 62 24.8%\nconseiller technique\nPositionnement tarifaire 61 24.4%\nélevé\n\n\nANNEXE 4 : REPORTING VISUEL EXHAUSTIF DU\nSONDAGE BtoC\nCette annexe regroupe l’intégralité des graphiques secondaires."
+    },
+    {
+      "page": 50,
+      "text": ""
+    },
+    {
+      "page": 51,
+      "text": ""
+    },
+    {
+      "page": 52,
+      "text": ""
+    },
+    {
+      "page": 53,
+      "text": "ANNEXE 5 : ÉCOSYSTÈME TECHNOLOGIQUE\nRETENU (OUTILS & LOGOS OFFICIELS)\nCette annexe synthétise l’ensemble des briques technologiques sélectionnées dans le\ncadre de la recommandation (Partie 3), leur rôle opérationnel dans le workflow de pré-\nqualification et leur coût mensuel intégré dans le budget OPEX.\n\nLogo officiel Outil retenu Rôle dans Forfait & coût\n l’architecture mensuel\n\n Aircall Gestion du numéro 30 € à 50 €/\n (Téléphonie dédié aux utilisateur/mois\n Cloud) annonces (120 € à 200 €/\n LeBonCoin, mois pour 4\n déclenchement des conseillers)\n Webhooks en\n temps réel et\n transfert d’appel\n vers les conseillers.\n\n ElevenLabs Orchestrateur vocal Pro (99 $/mois, 1\n Conversational AI temps réel (< 1s de 238 min) + 562 min\n latence) assurant la à 0,08 $/min =\n reconnaissance ~134 €/mois (1 800\n vocale (STT) et la min)\n synthèse vocale\n française naturelle\n (TTS).\n\n Mistral AI (LLM Cerveau ~15 € à 25 €/mois\n français, EU) conversationnel (consommation\n hébergé en tokens API pour 1\n Europe : conduit 800 min)\n l’échange avec un\n ton « Surf Shop »\n et extrait poids,\n niveau et budget\n sans rétention de\n données."
+    },
+    {
+      "page": 54,
+      "text": "n8n (n8n Cloud Plateforme Plan Starter EU :\n EU) d’automatisation 20 € à 24 €/mois (2\n hébergée en 500 exécutions)\n Europe : routage\n intelligent\n (détection des\n clients existants) et\n orchestration des\n appels API entre\n Aircall et Shopify.\n\n Shopify (CMS & Vérification des Inclus dans\n API GraphQL) stocks en temps l’infrastructure e-\n réel (neuf, commerce\n occasion, LLD), existante\n reconnaissance\n des fiches clients et\n génération\n automatique des\n paniers/devis\n personnalisés.\n\n\n\nANNEXE 6 : SOURCES DES CALCULS FINANCIERS,\nTARIFAIRES ET RÉGLEMENTAIRES\nCette annexe regroupe les sources officielles et références documentaires ayant servi à\nétablir les calculs de coûts salariaux (SMIC 2026), les tarifs des solutions SaaS retenues\net les règles de conformité RGPD/CNIL.\n\n• SMIC brut mensuel 2026 (1 897,35 € / 35h) — Service-Public.fr / INSEE : service-\npublic.fr (F2300)\n• Cotisations patronales et Réduction Générale (RGDU / allègements bas salaires) —\nURSSAF : mon-entreprise.urssaf.fr (Simulateur coût employeur)\n• Tarifs ElevenLabs Conversational AI (Forfait Pro à 99 $/mois, 1 238 min incluses, 0,08\n$/min en dépassement) : elevenlabs.io/pricing\n• Tarifs n8n Cloud EU (Forfait Starter à 20 €–24 €/mois pour 2 500 exécutions) : n8n.io/\npricing\n• Tarifs API Mistral AI (modèles de langage hébergés en Europe) : mistral.ai/pricing\n• Tarifs téléphonie Cloud Aircall (licences utilisateurs 30 €–50 €/mois) : aircall.io/pricing"
+    },
+    {
+      "page": 55,
+      "text": "• Durée de conservation des données de prospection commerciale (3 ans maximum\naprès le dernier contact) — CNIL : cnil.fr (Durées de conservation des données)"
+    }
+  ]
+}

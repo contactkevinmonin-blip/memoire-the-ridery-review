@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mémoire The Ridery — Plateforme de Correction & Annotation</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-title">Mémoire The Ridery</span>
+      <span class="brand-sub">Correction & Annotations (PDF 06/12/2026)</span>
+    </div>
+
+    <div class="search-group">
+      <div class="search-box" title="Recherche exacte par mot-clé (Ctrl+F)">
+        <label for="exactSearch">Ctrl+F</label>
+        <input id="exactSearch" type="search" placeholder="Mot exact (ex: ElevenLabs, 340 €, LeBonCoin)..." />
+        <span id="exactCount" class="search-count"></span>
+        <button id="prevMatch" class="btn sm" title="Précédent">▲</button>
+        <button id="nextMatch" class="btn sm" title="Suivant">▼</button>
+      </div>
+
+      <div class="search-box idea" title="Recherche sémantique par idée, concept ou synonyme">
+        <label for="ideaSearch">💡 Idée</label>
+        <input id="ideaSearch" type="search" placeholder="Chercher une idée (ex: merci, assistant vocal, coût smic, pvt...)" />
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="toggleAnnotate" class="btn active" title="Cliquer n'importe où sur le document pour annoter">
+        ✏️ Annoter : ON
+      </button>
+      <button id="shareLinkBtn" class="btn primary" title="Copier un lien contenant toutes vos annotations">
+        🔗 Copier lien annoté
+      </button>
+      <button id="exportJsonBtn" class="btn" title="Télécharger les annotations en JSON">
+        💾 Exporter
+      </button>
+      <button id="importJsonBtn" class="btn" title="Charger un fichier d'annotations JSON">
+        📂 Importer
+      </button>
+      <input id="importFileInput" type="file" accept=".json" style="display:none" />
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Sidebar: Sommaire & Notation rapide par partie/sous-partie -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span>Sommaire & Notation</span>
+        <span id="secStats" style="font-size:11px;font-weight:600;color:var(--primary)"></span>
+      </div>
+      <div id="sectionsList" class="sidebar-scroll"></div>
+    </aside>
+
+    <!-- Center: PDF.js Exact Page Viewer -->
+    <section id="viewerWrap" class="viewer-wrap">
+      <div class="page-bar">
+        <button id="prevPageBtn">◀</button>
+        <span>Page <strong id="currentPageNum">1</strong> / <span id="totalPageNum">55</span></span>
+        <button id="nextPageBtn">▶</button>
+        <span style="opacity:0.5">|</span>
+        <button id="zoomOutBtn">−</button>
+        <span id="zoomLabel">125%</span>
+        <button id="zoomInBtn">+</button>
+      </div>
+      <div id="pdfPagesContainer" style="display:flex;flex-direction:column;align-items:center;gap:18px;"></div>
+    </section>
+
+    <!-- Right Sidebar: Annotations & Résultats de recherche -->
+    <aside class="sidebar right">
+      <div class="tabs">
+        <button id="tabAnnos" class="tab active">Annotations (<span id="annoTotalCount">0</span>)</button>
+        <button id="tabSearch" class="tab">Recherche (<span id="searchTotalCount">0</span>)</button>
+      </div>
+
+      <div id="annosPane" style="display:flex;flex-direction:column;flex:1;overflow:hidden;">
+        <div class="summary-bar">
+          <button class="pill active" data-filter="all">Tout</button>
+          <button class="pill good" data-filter="good">👍 <span id="cntGood">0</span></button>
+          <button class="pill mid" data-filter="mid">🟰 <span id="cntMid">0</span></button>
+          <button class="pill bad" data-filter="bad">👎 <span id="cntBad">0</span></button>
+          <button class="pill" data-filter="note">💬 <span id="cntNote">0</span></button>
+        </div>
+        <div id="annotationsList" class="sidebar-scroll"></div>
+      </div>
+
+      <div id="searchPane" style="display:none;flex-direction:column;flex:1;overflow:hidden;">
+        <div id="searchResultsList" class="sidebar-scroll"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Annotation Modal -->
+  <div id="annoModalBackdrop" class="modal-backdrop">
+    <div class="modal">
+      <h3 id="modalTitle">Ajouter une annotation (Page 1)</h3>
+      <div class="verdict-row">
+        <div class="verdict-opt active good" data-v="good">👍 Bien</div>
+        <div class="verdict-opt mid" data-v="mid">🟰 Peut mieux faire</div>
+        <div class="verdict-opt bad" data-v="bad">👎 Pas bien</div>
+        <div class="verdict-opt note" data-v="note">💬 Remarque</div>
+      </div>
+      <input id="annoTargetInput" type="text" placeholder="Partie / sous-partie / paragraphe ciblé (optionnel)" />
+      <textarea id="annoCommentInput" placeholder="Votre remarque ou correction détaillée..."></textarea>
+      <div class="modal-footer">
+        <button id="deleteAnnoBtn" class="btn" style="color:var(--bad);display:none;">🗑 Supprimer</button>
+        <div style="display:flex;gap:8px;margin-left:auto;">
+          <button id="cancelAnnoBtn" class="btn">Annuler</button>
+          <button id="saveAnnoBtn" class="btn primary">Enregistrer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
