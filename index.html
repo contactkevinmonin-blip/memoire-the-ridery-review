@@ -9,15 +9,20 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
+    <div class="brand" style="min-width:155px;">
       <span class="brand-title">Mémoire The Ridery</span>
-      <span class="brand-sub">Correction & Annotations (PDF 06/12/2026)</span>
+      <span class="brand-sub">Correction collaborative (PDF 06/12/26)</span>
     </div>
 
-    <div class="search-group">
+    <div class="author-switch" title="Choisir qui rédige les annotations">
+      <button id="authorProfBtn" class="author-btn active prof">👨‍🏫 Professeur</button>
+      <button id="authorKevinBtn" class="author-btn kevin">🎓 Kévin</button>
+    </div>
+
+    <div class="search-group" style="max-width:520px;">
       <div class="search-box" title="Recherche exacte par mot-clé (Ctrl+F)">
         <label for="exactSearch">Ctrl+F</label>
-        <input id="exactSearch" type="search" placeholder="Mot exact (ex: ElevenLabs, 340 €, LeBonCoin)..." />
+        <input id="exactSearch" type="search" placeholder="Mot exact..." />
         <span id="exactCount" class="search-count"></span>
         <button id="prevMatch" class="btn sm" title="Précédent">▲</button>
         <button id="nextMatch" class="btn sm" title="Suivant">▼</button>
@@ -25,23 +30,26 @@
 
       <div class="search-box idea" title="Recherche sémantique par idée, concept ou synonyme">
         <label for="ideaSearch">💡 Idée</label>
-        <input id="ideaSearch" type="search" placeholder="Chercher une idée (ex: merci, assistant vocal, coût smic, pvt...)" />
+        <input id="ideaSearch" type="search" placeholder="Idée (merci, vocal, smic, pvt...)" />
       </div>
     </div>
 
     <div class="actions">
+      <button id="openGridBtn" class="btn" title="Remarque générale & évaluation structurée (SWOT, PESTEL, Finance, Annexes...)">
+        📝 Grille & Avis
+      </button>
+      <button id="openQcmBtn" class="btn" style="border-color:#7c3aed;color:#6d28d9;background:#f5f3ff;" title="Questionnaire bilan en 10 questions pour améliorer le mémoire">
+        📋 QCM (10 Q)
+      </button>
       <button id="toggleAnnotate" class="btn active" title="Cliquer n'importe où sur le document pour annoter">
         ✏️ Annoter : ON
       </button>
-      <button id="shareLinkBtn" class="btn primary" title="Copier un lien contenant toutes vos annotations">
-        🔗 Copier lien annoté
+      <button id="shareLinkBtn" class="btn primary" title="Copier un lien contenant TOUTES vos annotations, notes, grille et QCM">
+        🔗 Partager lien
       </button>
-      <button id="exportJsonBtn" class="btn" title="Télécharger les annotations en JSON">
-        💾 Exporter
-      </button>
-      <button id="importJsonBtn" class="btn" title="Charger un fichier d'annotations JSON">
-        📂 Importer
-      </button>
+      <button id="exportJsonBtn" class="btn" title="Télécharger tout en JSON">💾 JSON</button>
+      <button id="exportTxtBtn" class="btn" title="Télécharger un rapport lisible (.txt)">📄 Rapport</button>
+      <button id="importJsonBtn" class="btn" title="Charger un fichier JSON reçu">📂</button>
       <input id="importFileInput" type="file" accept=".json" style="display:none" />
     </div>
   </header>
@@ -84,6 +92,8 @@
           <button class="pill mid" data-filter="mid">🟰 <span id="cntMid">0</span></button>
           <button class="pill bad" data-filter="bad">👎 <span id="cntBad">0</span></button>
           <button class="pill" data-filter="note">💬 <span id="cntNote">0</span></button>
+          <button class="pill" data-filter="prof" style="background:#ede9fe;color:#6d28d9;border-color:#c4b5fd;">👨‍🏫 Prof</button>
+          <button class="pill" data-filter="kevin" style="background:#e0f2fe;color:#0369a1;border-color:#7dd3fc;">🎓 Kévin</button>
         </div>
         <div id="annotationsList" class="sidebar-scroll"></div>
       </div>
@@ -94,7 +104,7 @@
     </aside>
   </main>
 
-  <!-- Annotation Modal -->
+  <!-- Pin Annotation Modal -->
   <div id="annoModalBackdrop" class="modal-backdrop">
     <div class="modal">
       <h3 id="modalTitle">Ajouter une annotation (Page 1)</h3>
@@ -112,6 +122,36 @@
           <button id="cancelAnnoBtn" class="btn">Annuler</button>
           <button id="saveAnnoBtn" class="btn primary">Enregistrer</button>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Structured Evaluation Grid Modal (Remarque générale, SWOT, PESTEL, Porter, Finance, Annexes...) -->
+  <div id="gridModalBackdrop" class="modal-backdrop">
+    <div class="modal wide">
+      <div class="modal-head">
+        <h3>📝 Grille d’évaluation structurée (tout le mémoire, blocs & annexes)</h3>
+        <button id="closeGridBtn" class="btn sm">✕ Fermer</button>
+      </div>
+      <div id="gridModalBody" class="modal-body"></div>
+      <div class="modal-foot">
+        <button id="goToQcmFromGridBtn" class="btn" style="border-color:#7c3aed;color:#6d28d9;">Passer au QCM Bilan (10 Q) →</button>
+        <button id="saveGridBtn" class="btn primary">Enregistrer la grille</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10-Question QCM Modal -->
+  <div id="qcmModalBackdrop" class="modal-backdrop">
+    <div class="modal wide">
+      <div class="modal-head">
+        <h3>📋 QCM Bilan Professeur — 10 questions pour améliorer le mémoire</h3>
+        <button id="closeQcmBtn" class="btn sm">✕ Fermer</button>
+      </div>
+      <div id="qcmModalBody" class="modal-body"></div>
+      <div class="modal-foot">
+        <span id="qcmProgress" style="font-size:12px;color:var(--muted);margin-right:auto;"></span>
+        <button id="saveQcmBtn" class="btn primary">Enregistrer le QCM</button>
       </div>
     </div>
   </div>

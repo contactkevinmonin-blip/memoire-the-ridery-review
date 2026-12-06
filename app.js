@@ -1,7 +1,7 @@
 pdfjsLib.GlobalWorkerOptions.workerSrc =
   "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
 
-const STORAGE_KEY = "ridery_memoire_review_v1";
+const STORAGE_KEY = "ridery_memoire_review_v2";
 
 // French concept & synonym dictionary for "Chercheur d'idée"
 const CONCEPT_MAP = {
@@ -47,76 +47,190 @@ const STOPWORDS = new Set([
   "plus", "moins", "tres", "tout", "tous", "toute", "ca", "c", "ne", "pas", "si", "comme"
 ]);
 
+const GRID_BLOCKS = [
+  { id: "general", title: "🌟 Remarque générale sur l’ensemble du mémoire (fond, forme, cohérence)" },
+  { id: "intro", title: "Remerciements, Introduction générale & Problématique" },
+  { id: "entreprise", title: "Présentation de The Ridery, BMC & Marketing Mix (7P)" },
+  { id: "diag_ext", title: "Diagnostics externes : PESTEL & 5 Forces de Porter" },
+  { id: "swot", title: "Matrice BCG, SWOT & SWOT Croisé (section 2.3.3)" },
+  { id: "missions", title: "Bilan de compétences & Présentation des missions (section 3)" },
+  { id: "methodo", title: "Méthodologie & Enquêtes (API Shopify, équipe, sondage 250 BtoC)" },
+  { id: "graphiques", title: "Graphiques & Tableaux (Figures 1 à 8 : clarté, placement, analyse)" },
+  { id: "archi_ia", title: "Architecture technique retenue (Aircall + ElevenLabs + Mistral + n8n + Shopify)" },
+  { id: "finance", title: "Modélisation financière (OPEX 340 €, SMIC 2 010 €, 3 scénarios ROI & amortissement)" },
+  { id: "kpis_rgpd", title: "KPIs retenus, Limites & RGPD « sans déshumaniser »" },
+  { id: "conclusions", title: "Conclusion générale, Conclusion personnelle & Bibliographie" },
+  { id: "annexes_qual", title: "Annexes 1 & 2 (Retranscriptions Lucas Jacquier & Kévin Brigant)" },
+  { id: "annexes_quant", title: "Annexes 3, 4, 5 & 6 (Sondage chiffré, graphiques, logos, sources)" },
+];
+
+const QCM_QUESTIONS = [
+  {
+    id: "q1",
+    q: "1. La problématique est-elle clairement formulée et la recommandation y répond-elle directement ?",
+    opts: [
+      "Oui, l’alignement problématique → diagnostic → recommandation est très solide",
+      "Oui dans l’ensemble, mais la transition entre la Partie 2 et la Partie 3 peut être renforcée",
+      "Partiellement, certains points de la problématique restent à mieux couvrir",
+    ],
+  },
+  {
+    id: "q2",
+    q: "2. Que pensez-vous de la crédibilité de l’architecture technique choisie (Aircall + ElevenLabs + Mistral AI + n8n + Shopify) ?",
+    opts: [
+      "Très pertinente, réaliste et bien adaptée à une PME comme The Ridery",
+      "Intéressante, mais mérite d’être un peu vulgarisée pour un jury non technique",
+      "Trop complexe à déployer en 3 mois, prévoir un calendrier plus prudent",
+    ],
+  },
+  {
+    id: "q3",
+    q: "3. Les calculs financiers (OPEX ~340 €/mois, SMIC chargé ~2 010 €/mois, 3 scénarios ROI) sont-ils convaincants ?",
+    opts: [
+      "Oui, les hypothèses sont transparentes, justifiées et réalistes",
+      "Bons calculs, mais ajouter encore plus de prudence sur le scénario « Haute Saison »",
+      "Il faudrait préciser davantage certaines charges ou coûts cachés",
+    ],
+  },
+  {
+    id: "q4",
+    q: "4. Les diagnostics stratégiques (BMC, PESTEL, Porter, SWOT & SWOT Croisé) sont-ils suffisamment exploités ?",
+    opts: [
+      "Oui, le SWOT Croisé relie très bien les diagnostics au plan d’actions",
+      "Corrects, mais quelques éléments pourraient être davantage chiffrés ou sourcés",
+      "Trop descriptifs, il faut synthétiser davantage",
+    ],
+  },
+  {
+    id: "q5",
+    q: "5. Que pensez-vous des graphiques (Figures 1 à 8) et de leur intégration dans le texte ?",
+    opts: [
+      "Clairs, bien placés et bien commentés",
+      "Bons visuels, mais certains commentaires gagneraient à être un peu plus synthétiques",
+      "Revoir la mise en page ou la taille de certains graphiques avant l’export final",
+    ],
+  },
+  {
+    id: "q6",
+    q: "6. Les retranscriptions d’entretiens (Annexes 1 & 2) et le sondage (Annexe 3) paraissent-ils authentiques et exploitables ?",
+    opts: [
+      "Oui, le ton est naturel et les données appuient bien la démonstration",
+      "Bien construits, quelques formulations à ajuster pour plus de neutralité académique",
+      "Trop longs ou trop orientés vers la solution souhaitée",
+    ],
+  },
+  {
+    id: "q7",
+    q: "7. L’approche RGPD « sans déshumaniser l’accueil » vous semble-t-elle défendable devant un jury ?",
+    opts: [
+      "Oui, c’est malin et fidèle au positionnement « Surf Shop » tout en respectant l’information",
+      "À nuancer à l’oral : prévoir une mention écrite complémentaire sur les annonces/site",
+      "Risqué juridiquement : il faudrait renforcer le consentement explicite",
+    ],
+  },
+  {
+    id: "q8",
+    q: "8. Sur le plan rédactionnel (orthographe, fluidité, niveau académique), quel est votre ressenti global ?",
+    opts: [
+      "Fluide, professionnel et de très bon niveau académique",
+      "Bon niveau général, quelques phrases encore à alléger ou corriger (voir mes pins)",
+      "Nécessite une relecture approfondie de la forme avant dépôt",
+    ],
+  },
+  {
+    id: "q9",
+    q: "9. Quelle est la PRIORITÉ n°1 à améliorer avant le dépôt final / la soutenance ?",
+    opts: [
+      "Rien de majeur : juste mettre à jour la table des matières et peaufiner la soutenance orale",
+      "Approfondir la conduite du changement / l’adoption par l’équipe et les clients",
+      "Revoir certains passages précis annotés directement dans le document",
+    ],
+  },
+  {
+    id: "q10",
+    q: "10. En l’état actuel, quelle appréciation globale donnez-vous à ce mémoire ?",
+    opts: [
+      "Excellent travail (16–20/20) — Prêt pour le dépôt après micro-ajustements",
+      "Très bon travail (14–16/20) — Quelques améliorations ciblées à apporter",
+      "Travail correct (12–14/20) — Des points importants à retravailler",
+    ],
+  },
+];
+
 const state = {
   pdfDoc: null,
   indexData: null,
   scale: 1.25,
   currentPage: 1,
   annotateMode: true,
+  currentAuthor: "prof", // "prof" | "kevin"
   filter: "all",
   exactMatches: [],
   exactIdx: -1,
   // Persisted data
-  sectionRatings: {}, // { secId: 'good'|'mid'|'bad' }
-  annotations: [],    // [{ id, page, x, y, verdict, target, comment, createdAt }]
+  sectionRatings: {}, // { secId: { rating: 'good'|'mid'|'bad', author: 'prof'|'kevin' } }
+  annotations: [],    // [{ id, page, x, y, verdict, target, comment, author, createdAt }]
+  gridEval: {},       // { blockId: { verdict: 'good'|'mid'|'bad'|'', comment: '', author: 'prof'|'kevin' } }
+  qcmAnswers: {},     // { qId: { choice: string, custom: string } }
   editingAnnoId: null,
-  pendingCoords: null, // { page, x, y }
+  pendingCoords: null,
 };
 
-const pageElements = new Map(); // pageNum -> { card, canvas, textLayer, annoLayer, renderedScale }
+const pageElements = new Map();
 
 function normalizeText(str) {
-  return (str || "")
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "");
+  return (str || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
 function showToast(msg) {
   const t = document.getElementById("toast");
   t.textContent = msg;
   t.classList.add("show");
-  setTimeout(() => t.classList.remove("show"), 2600);
+  setTimeout(() => t.classList.remove("show"), 2700);
 }
 
 function loadState() {
-  // 1. Check URL hash first
   if (location.hash.startsWith("#annos=")) {
     try {
       const b64 = decodeURIComponent(location.hash.slice(7));
       const jsonStr = decodeURIComponent(escape(atob(b64)));
       const parsed = JSON.parse(jsonStr);
-      if (parsed && Array.isArray(parsed.annotations)) {
-        state.annotations = parsed.annotations;
+      if (parsed) {
+        state.annotations = parsed.annotations || [];
         state.sectionRatings = parsed.sectionRatings || {};
+        state.gridEval = parsed.gridEval || {};
+        state.qcmAnswers = parsed.qcmAnswers || {};
         saveState(false);
-        showToast("Annotations chargées depuis le lien partagé !");
+        showToast("Correction complète chargée depuis le lien partagé !");
         return;
       }
     } catch (e) {
       console.warn("Invalid hash data", e);
     }
   }
-  // 2. Fallback to localStorage
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
       state.annotations = parsed.annotations || [];
       state.sectionRatings = parsed.sectionRatings || {};
+      state.gridEval = parsed.gridEval || {};
+      state.qcmAnswers = parsed.qcmAnswers || {};
     }
   } catch (e) {}
 }
 
-function saveState(updateStats = true) {
+function saveState(updateUI = true) {
   localStorage.setItem(
     STORAGE_KEY,
     JSON.stringify({
       sectionRatings: state.sectionRatings,
       annotations: state.annotations,
+      gridEval: state.gridEval,
+      qcmAnswers: state.qcmAnswers,
     })
   );
-  if (updateStats) {
+  if (updateUI) {
     renderSections();
     renderAnnotationsList();
     renderAllPagePins();
@@ -151,6 +265,18 @@ function getSectionForPage(pageNum) {
   return best;
 }
 
+function getRatingVal(secId) {
+  const r = state.sectionRatings[secId];
+  if (!r) return null;
+  return typeof r === "string" ? r : r.rating;
+}
+
+function getRatingAuthor(secId) {
+  const r = state.sectionRatings[secId];
+  if (!r || typeof r === "string") return "prof";
+  return r.author || "prof";
+}
+
 function renderSections() {
   const container = document.getElementById("sectionsList");
   if (!state.indexData) return;
@@ -158,7 +284,8 @@ function renderSections() {
 
   let ratedCount = 0;
   state.indexData.sections.forEach((sec) => {
-    const rating = state.sectionRatings[sec.id] || null;
+    const rating = getRatingVal(sec.id);
+    const rAuthor = getRatingAuthor(sec.id);
     if (rating) ratedCount++;
     const hasNotes = state.annotations.some((a) => a.target === sec.title);
 
@@ -189,8 +316,8 @@ function renderSections() {
       btn.title = label;
       btn.onclick = (e) => {
         e.stopPropagation();
-        if (state.sectionRatings[sec.id] === val) delete state.sectionRatings[sec.id];
-        else state.sectionRatings[sec.id] = val;
+        if (getRatingVal(sec.id) === val) delete state.sectionRatings[sec.id];
+        else state.sectionRatings[sec.id] = { rating: val, author: state.currentAuthor };
         saveState();
       };
       ctrls.appendChild(btn);
@@ -206,6 +333,13 @@ function renderSections() {
       openAnnoModal({ page: sec.page, x: 50, y: 18 }, sec.title);
     };
     ctrls.appendChild(noteBtn);
+
+    if (rating) {
+      const tag = document.createElement("span");
+      tag.className = `author-tag ${rAuthor}`;
+      tag.textContent = rAuthor === "prof" ? "Prof" : "Kévin";
+      ctrls.appendChild(tag);
+    }
 
     div.onclick = () => goToPage(sec.page);
     div.append(top, ctrls);
@@ -240,7 +374,6 @@ async function buildPagePlaceholders() {
 
     card.addEventListener("click", (e) => {
       if (!state.annotateMode) return;
-      // Don't trigger if user is selecting text or clicking an existing pin
       if (e.target.closest(".anno-pin")) return;
       const sel = window.getSelection().toString().trim();
       const rect = card.getBoundingClientRect();
@@ -300,7 +433,6 @@ async function renderPdfPage(pageNum) {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   await page.render({ canvasContext: ctx, viewport: vp }).promise;
 
-  // Render selectable textLayer
   entry.textLayer.innerHTML = "";
   entry.textLayer.style.width = `${vp.width}px`;
   entry.textLayer.style.height = `${vp.height}px`;
@@ -333,12 +465,13 @@ function renderAllPagePins() {
     annoLayer.innerHTML = "";
     const pageAnnos = state.annotations.filter((a) => a.page === pageNum);
     pageAnnos.forEach((a) => {
+      const auth = a.author || "prof";
       const pin = document.createElement("div");
-      pin.className = `anno-pin ${a.verdict}`;
+      pin.className = `anno-pin ${a.verdict} author-${auth}`;
       pin.style.left = `${a.x}%`;
       pin.style.top = `${a.y}%`;
       pin.textContent = a.verdict === "good" ? "👍" : a.verdict === "mid" ? "🟰" : a.verdict === "bad" ? "👎" : "💬";
-      pin.title = `${a.target ? a.target + " — " : ""}${a.comment || "Cliquer pour voir"}`;
+      pin.title = `[${auth === "prof" ? "Professeur" : "Kévin"}] ${a.target ? a.target + " — " : ""}${a.comment || ""}`;
       pin.onclick = (e) => {
         e.stopPropagation();
         editAnnotation(a.id);
@@ -359,14 +492,14 @@ function goToPage(pageNum) {
   }
 }
 
-// Modal logic
 function openAnnoModal(coords, defaultTarget = "", existing = null) {
   state.pendingCoords = coords;
   state.editingAnnoId = existing ? existing.id : null;
+  const authLabel = (existing ? existing.author : state.currentAuthor) === "prof" ? "👨‍🏫 Professeur" : "🎓 Kévin";
 
   document.getElementById("modalTitle").textContent = existing
-    ? `Modifier l'annotation (Page ${coords.page})`
-    : `Ajouter une annotation (Page ${coords.page})`;
+    ? `Modifier l'annotation — Page ${coords.page} (${authLabel})`
+    : `Nouvelle annotation — Page ${coords.page} (${authLabel})`;
 
   const verdict = existing ? existing.verdict : "good";
   document.querySelectorAll(".verdict-opt").forEach((el) => {
@@ -408,23 +541,31 @@ function renderAnnotationsList() {
   list.innerHTML = "";
 
   const filtered = state.annotations
-    .filter((a) => state.filter === "all" || a.verdict === state.filter)
+    .filter((a) => {
+      if (state.filter === "all") return true;
+      if (state.filter === "prof" || state.filter === "kevin") return (a.author || "prof") === state.filter;
+      return a.verdict === state.filter;
+    })
     .sort((a, b) => a.page - b.page || a.y - b.y);
 
   if (filtered.length === 0) {
     list.innerHTML = `<p style="font-size:12.5px;color:var(--muted);text-align:center;margin-top:24px;">
-      Aucune annotation pour le moment.<br/>Cliquez n’importe où sur une page ou sur 💬 dans le sommaire !
+      Aucune annotation pour ce filtre.<br/>Cliquez sur une page, sur 💬 dans le sommaire, ou ouvrez <b>📝 Grille & Avis</b>.
     </p>`;
     return;
   }
 
   const labels = { good: "👍 Bien", mid: "🟰 Peut mieux faire", bad: "👎 Pas bien", note: "💬 Remarque" };
   filtered.forEach((a) => {
+    const auth = a.author || "prof";
     const card = document.createElement("div");
     card.className = "anno-card";
     card.innerHTML = `
       <div class="anno-card-head">
-        <span class="anno-badge ${a.verdict}">${labels[a.verdict]}</span>
+        <div style="display:flex;align-items:center;gap:5px;">
+          <span class="anno-badge ${a.verdict}">${labels[a.verdict]}</span>
+          <span class="author-tag ${auth}">${auth === "prof" ? "👨‍🏫 Professeur" : "🎓 Kévin"}</span>
+        </div>
         <span style="color:var(--muted)">Page ${a.page}</span>
       </div>
       ${a.target ? `<div class="anno-target">${escapeHtml(a.target)}</div>` : ""}
@@ -437,6 +578,120 @@ function renderAnnotationsList() {
 
 function escapeHtml(s) {
   return (s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// Structured Grid Modal
+function openGridModal() {
+  const body = document.getElementById("gridModalBody");
+  body.innerHTML = "";
+  GRID_BLOCKS.forEach((blk) => {
+    const cur = state.gridEval[blk.id] || { verdict: "", comment: "", author: state.currentAuthor };
+    const div = document.createElement("div");
+    div.className = "grid-item";
+    div.dataset.blockId = blk.id;
+    div.innerHTML = `
+      <div class="grid-item-head">
+        <span class="grid-item-title">${escapeHtml(blk.title)}</span>
+        <div style="display:flex;gap:4px;align-items:center;">
+          ${cur.author && (cur.verdict || cur.comment) ? `<span class="author-tag ${cur.author}">${cur.author === "prof" ? "👨‍🏫 Prof" : "🎓 Kévin"}</span>` : ""}
+          <button type="button" class="rate-btn ${cur.verdict === "good" ? "sel-good" : ""}" data-v="good">👍 Bien</button>
+          <button type="button" class="rate-btn ${cur.verdict === "mid" ? "sel-mid" : ""}" data-v="mid">🟰 À améliorer</button>
+          <button type="button" class="rate-btn ${cur.verdict === "bad" ? "sel-bad" : ""}" data-v="bad">👎 Pas bien</button>
+        </div>
+      </div>
+      <textarea placeholder="Votre remarque détaillée sur ce bloc...">${escapeHtml(cur.comment || "")}</textarea>
+    `;
+    div.querySelectorAll(".rate-btn").forEach((btn) => {
+      btn.onclick = () => {
+        const v = btn.dataset.v;
+        const already = btn.classList.contains(`sel-${v}`);
+        div.querySelectorAll(".rate-btn").forEach((b) => b.classList.remove("sel-good", "sel-mid", "sel-bad"));
+        if (!already) btn.classList.add(`sel-${v}`);
+      };
+    });
+    body.appendChild(div);
+  });
+  document.getElementById("gridModalBackdrop").classList.add("open");
+}
+
+function saveGridModal() {
+  document.querySelectorAll("#gridModalBody .grid-item").forEach((div) => {
+    const id = div.dataset.blockId;
+    const activeBtn = div.querySelector(".rate-btn.sel-good, .rate-btn.sel-mid, .rate-btn.sel-bad");
+    const verdict = activeBtn ? activeBtn.dataset.v : "";
+    const comment = div.querySelector("textarea").value.trim();
+    if (verdict || comment) {
+      state.gridEval[id] = { verdict, comment, author: state.currentAuthor };
+    } else {
+      delete state.gridEval[id];
+    }
+  });
+  saveState();
+  document.getElementById("gridModalBackdrop").classList.remove("open");
+  showToast("Grille d’évaluation enregistrée !");
+}
+
+// 10-Question QCM Modal
+function openQcmModal() {
+  const body = document.getElementById("qcmModalBody");
+  body.innerHTML = "";
+  QCM_QUESTIONS.forEach((item) => {
+    const saved = state.qcmAnswers[item.id] || { choice: "", custom: "" };
+    const card = document.createElement("div");
+    card.className = "qcm-card";
+    card.dataset.qid = item.id;
+
+    let optsHtml = item.opts
+      .map(
+        (opt, i) => `
+      <label class="qcm-opt">
+        <input type="radio" name="qcm_${item.id}" value="${escapeHtml(opt)}" ${saved.choice === opt ? "checked" : ""} />
+        <span>${escapeHtml(opt)}</span>
+      </label>`
+      )
+      .join("");
+
+    optsHtml += `
+      <label class="qcm-opt">
+        <input type="radio" name="qcm_${item.id}" value="__CUSTOM__" ${saved.choice === "__CUSTOM__" ? "checked" : ""} />
+        <span><strong>Autre / Rédiger ma propre réponse :</strong></span>
+      </label>
+      <input type="text" class="qcm-custom" placeholder="Rédigez librement votre réponse si aucun choix ne convient..." value="${escapeHtml(saved.custom || "")}" />
+    `;
+
+    card.innerHTML = `<div class="qcm-q">${escapeHtml(item.q)}</div>${optsHtml}`;
+    const customInput = card.querySelector(".qcm-custom");
+    customInput.addEventListener("focus", () => {
+      card.querySelector('input[value="__CUSTOM__"]').checked = true;
+    });
+    body.appendChild(card);
+  });
+  updateQcmProgress();
+  document.getElementById("qcmModalBackdrop").classList.add("open");
+}
+
+function updateQcmProgress() {
+  const answered = Object.values(state.qcmAnswers).filter((x) => x && (x.choice || x.custom)).length;
+  document.getElementById("qcmProgress").textContent = `${answered} / ${QCM_QUESTIONS.length} questions répondues`;
+}
+
+function saveQcmModal() {
+  document.querySelectorAll("#qcmModalBody .qcm-card").forEach((card) => {
+    const qid = card.dataset.qid;
+    const checked = card.querySelector(`input[name="qcm_${qid}"]:checked`);
+    const custom = card.querySelector(".qcm-custom").value.trim();
+    if (checked || custom) {
+      state.qcmAnswers[qid] = {
+        choice: checked ? checked.value : custom ? "__CUSTOM__" : "",
+        custom,
+        author: state.currentAuthor,
+      };
+    }
+  });
+  saveState();
+  updateQcmProgress();
+  document.getElementById("qcmModalBackdrop").classList.remove("open");
+  showToast("QCM Bilan enregistré !");
 }
 
 // Search 1: Exact Ctrl+F search
@@ -463,8 +718,7 @@ function runExactSearch() {
     while (idx !== -1) {
       const start = Math.max(0, idx - 50);
       const end = Math.min(pg.text.length, idx + q.length + 70);
-      const snippet = pg.text.slice(start, end);
-      matches.push({ page: pg.page, section: getSectionForPage(pg.page), snippet, query: raw });
+      matches.push({ page: pg.page, section: getSectionForPage(pg.page), snippet: pg.text.slice(start, end), query: raw });
       idx = norm.indexOf(q, idx + q.length);
     }
   });
@@ -502,7 +756,7 @@ function runIdeaSearch() {
 
   const scored = [];
   state.indexData.pages.forEach((pg) => {
-    if (pg.page <= 5) return; // prioritize real content over TOC
+    if (pg.page <= 5) return;
     const pNorm = normalizeText(pg.text);
     const secTitle = getSectionForPage(pg.page);
     const secNorm = normalizeText(secTitle);
@@ -515,8 +769,7 @@ function runIdeaSearch() {
       const isOriginal = tokens.includes(term);
       const weight = isOriginal ? 4 : 2;
       if (secNorm.includes(term)) score += weight * 3;
-      const parts = pNorm.split(term);
-      const cnt = parts.length - 1;
+      const cnt = pNorm.split(term).length - 1;
       if (cnt > 0) {
         score += Math.min(cnt, 5) * weight;
         if (cnt > bestCount || isOriginal) {
@@ -530,9 +783,7 @@ function runIdeaSearch() {
       let snippet = pg.text.slice(0, 140);
       if (bestTerm) {
         const pos = pNorm.indexOf(bestTerm);
-        if (pos !== -1) {
-          snippet = pg.text.slice(Math.max(0, pos - 45), Math.min(pg.text.length, pos + 95));
-        }
+        if (pos !== -1) snippet = pg.text.slice(Math.max(0, pos - 45), Math.min(pg.text.length, pos + 95));
       }
       scored.push({ page: pg.page, section: secTitle, snippet, score, query: bestTerm });
     }
@@ -583,7 +834,82 @@ function switchRightTab(tab) {
   document.getElementById("searchPane").style.display = isAnnos ? "none" : "flex";
 }
 
+function buildTextReport() {
+  const lines = [];
+  lines.push("====================================================");
+  lines.push("RAPPORT DE CORRECTION — MÉMOIRE THE RIDERY");
+  lines.push(`Exporté le ${new Date().toLocaleString("fr-FR")}`);
+  lines.push("====================================================\n");
+
+  lines.push("1. GRILLE D'ÉVALUATION STRUCTURÉE (BLOCS & ANNEXES)");
+  lines.push("----------------------------------------------------");
+  GRID_BLOCKS.forEach((blk) => {
+    const g = state.gridEval[blk.id];
+    if (g && (g.verdict || g.comment)) {
+      const vMap = { good: "👍 BIEN", mid: "🟰 PEUT MIEUX FAIRE", bad: "👎 PAS BIEN", "": "💬 AVIS" };
+      const auth = g.author === "kevin" ? "Kévin" : "Professeur";
+      lines.push(`\n[${auth}] ${blk.title} -> ${vMap[g.verdict] || ""}`);
+      if (g.comment) lines.push(`   Remarque : ${g.comment}`);
+    }
+  });
+
+  lines.push("\n\n2. NOTATION PAR PARTIE / SOUS-PARTIE DU SOMMAIRE");
+  lines.push("----------------------------------------------------");
+  if (state.indexData) {
+    state.indexData.sections.forEach((s) => {
+      const r = getRatingVal(s.id);
+      if (r) {
+        const auth = getRatingAuthor(s.id) === "kevin" ? "Kévin" : "Professeur";
+        const vMap = { good: "👍 Bien", mid: "🟰 Peut mieux faire", bad: "👎 Pas bien" };
+        lines.push(`- [${auth}] p.${s.page} | ${s.title} : ${vMap[r]}`);
+      }
+    });
+  }
+
+  lines.push("\n\n3. ANNOTATIONS SUR LES PAGES");
+  lines.push("----------------------------------------------------");
+  state.annotations
+    .slice()
+    .sort((a, b) => a.page - b.page)
+    .forEach((a) => {
+      const auth = (a.author || "prof") === "kevin" ? "Kévin" : "Professeur";
+      const vMap = { good: "👍 Bien", mid: "🟰 Peut mieux faire", bad: "👎 Pas bien", note: "💬 Remarque" };
+      lines.push(`\n[Page ${a.page} | ${auth} | ${vMap[a.verdict]}] ${a.target || ""}`);
+      lines.push(`   ${a.comment || "(Sans texte)"}`);
+    });
+
+  lines.push("\n\n4. QCM BILAN PROFESSEUR (10 QUESTIONS)");
+  lines.push("----------------------------------------------------");
+  QCM_QUESTIONS.forEach((item) => {
+    const ans = state.qcmAnswers[item.id];
+    lines.push(`\n${item.q}`);
+    if (!ans || (!ans.choice && !ans.custom)) {
+      lines.push("   Réponse : (Non renseignée)");
+    } else if (ans.choice === "__CUSTOM__") {
+      lines.push(`   Réponse libre : ${ans.custom}`);
+    } else {
+      lines.push(`   Choix : ${ans.choice}${ans.custom ? ` | Précision : ${ans.custom}` : ""}`);
+    }
+  });
+
+  return lines.join("\n");
+}
+
 function setupEvents() {
+  // Author switch
+  document.getElementById("authorProfBtn").onclick = () => {
+    state.currentAuthor = "prof";
+    document.getElementById("authorProfBtn").classList.add("active");
+    document.getElementById("authorKevinBtn").classList.remove("active");
+    showToast("Mode rédacteur : 👨‍🏫 Professeur");
+  };
+  document.getElementById("authorKevinBtn").onclick = () => {
+    state.currentAuthor = "kevin";
+    document.getElementById("authorKevinBtn").classList.add("active");
+    document.getElementById("authorProfBtn").classList.remove("active");
+    showToast("Mode rédacteur : 🎓 Kévin (Auteur)");
+  };
+
   // Search inputs
   let exactTimer = null;
   document.getElementById("exactSearch").addEventListener("input", () => {
@@ -609,7 +935,6 @@ function setupEvents() {
     ideaTimer = setTimeout(runIdeaSearch, 200);
   });
 
-  // Ctrl+F shortcut
   window.addEventListener("keydown", (e) => {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f") {
       e.preventDefault();
@@ -635,7 +960,7 @@ function setupEvents() {
     goToPage(state.currentPage);
   };
 
-  // Annotate mode toggle
+  // Annotate toggle
   document.getElementById("toggleAnnotate").onclick = () => {
     state.annotateMode = !state.annotateMode;
     const btn = document.getElementById("toggleAnnotate");
@@ -644,7 +969,7 @@ function setupEvents() {
     pageElements.forEach(({ card }) => card.classList.toggle("annotate-cursor", state.annotateMode));
   };
 
-  // Modal controls
+  // Pin modal
   document.querySelectorAll(".verdict-opt").forEach((el) => {
     el.onclick = () => {
       document.querySelectorAll(".verdict-opt").forEach((x) => x.classList.remove("active"));
@@ -672,6 +997,7 @@ function setupEvents() {
         verdict,
         target,
         comment,
+        author: state.currentAuthor,
         createdAt: new Date().toISOString(),
       });
     }
@@ -687,6 +1013,19 @@ function setupEvents() {
     closeAnnoModal();
     showToast("Annotation supprimée");
   };
+
+  // Grid & QCM modals
+  document.getElementById("openGridBtn").onclick = openGridModal;
+  document.getElementById("closeGridBtn").onclick = () => document.getElementById("gridModalBackdrop").classList.remove("open");
+  document.getElementById("saveGridBtn").onclick = saveGridModal;
+  document.getElementById("goToQcmFromGridBtn").onclick = () => {
+    saveGridModal();
+    openQcmModal();
+  };
+
+  document.getElementById("openQcmBtn").onclick = openQcmModal;
+  document.getElementById("closeQcmBtn").onclick = () => document.getElementById("qcmModalBackdrop").classList.remove("open");
+  document.getElementById("saveQcmBtn").onclick = saveQcmModal;
 
   // Right sidebar tabs & filters
   document.getElementById("tabAnnos").onclick = () => switchRightTab("annos");
@@ -705,28 +1044,45 @@ function setupEvents() {
     const payload = JSON.stringify({
       sectionRatings: state.sectionRatings,
       annotations: state.annotations,
+      gridEval: state.gridEval,
+      qcmAnswers: state.qcmAnswers,
     });
     const b64 = btoa(unescape(encodeURIComponent(payload)));
     const url = `${location.origin}${location.pathname}#annos=${encodeURIComponent(b64)}`;
     try {
       await navigator.clipboard.writeText(url);
-      showToast("Lien annoté copié dans le presse-papiers !");
+      showToast("Lien complet (notes + grille + QCM) copié !");
     } catch {
-      prompt("Copiez ce lien contenant toutes vos annotations :", url);
+      prompt("Copiez ce lien contenant toute votre correction :", url);
     }
   };
 
   // Export JSON
   document.getElementById("exportJsonBtn").onclick = () => {
     const blob = new Blob(
-      [JSON.stringify({ sectionRatings: state.sectionRatings, annotations: state.annotations }, null, 2)],
+      [JSON.stringify({
+        sectionRatings: state.sectionRatings,
+        annotations: state.annotations,
+        gridEval: state.gridEval,
+        qcmAnswers: state.qcmAnswers,
+      }, null, 2)],
       { type: "application/json" }
     );
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "correction_memoire_the_ridery.json";
     a.click();
-    showToast("Fichier de correction téléchargé !");
+    showToast("Fichier JSON téléchargé !");
+  };
+
+  // Export TXT Report
+  document.getElementById("exportTxtBtn").onclick = () => {
+    const blob = new Blob([buildTextReport()], { type: "text/plain;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "rapport_correction_memoire_the_ridery.txt";
+    a.click();
+    showToast("Rapport lisible téléchargé !");
   };
 
   // Import JSON
@@ -740,8 +1096,10 @@ function setupEvents() {
         const parsed = JSON.parse(reader.result);
         state.annotations = parsed.annotations || [];
         state.sectionRatings = parsed.sectionRatings || {};
+        state.gridEval = parsed.gridEval || {};
+        state.qcmAnswers = parsed.qcmAnswers || {};
         saveState();
-        showToast("Annotations importées avec succès !");
+        showToast("Correction complète importée avec succès !");
       } catch {
         alert("Fichier JSON invalide.");
       }

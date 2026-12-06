@@ -521,3 +521,141 @@ html, body {
   .workspace { grid-template-columns: 1fr; }
   .sidebar { display: none; }
 }
+
+/* Author identity & badges */
+.author-switch {
+  display: flex;
+  align-items: center;
+  background: #f1f5f9;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+.author-btn {
+  border: none;
+  background: transparent;
+  padding: 4px 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--muted);
+}
+.author-btn.active.prof {
+  background: #7c3aed;
+  color: #fff;
+}
+.author-btn.active.kevin {
+  background: #0284c7;
+  color: #fff;
+}
+
+.author-tag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+.author-tag.prof { background: #ede9fe; color: #6d28d9; }
+.author-tag.kevin { background: #e0f2fe; color: #0369a1; }
+
+.anno-pin.author-prof { box-shadow: 0 0 0 2px #7c3aed, 0 3px 10px rgba(0,0,0,0.3); }
+.anno-pin.author-kevin { box-shadow: 0 0 0 2px #0284c7, 0 3px 10px rgba(0,0,0,0.3); }
+
+/* Wide modal for Grille Complète & QCM */
+.modal.wide {
+  width: 780px;
+  max-width: 95vw;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+.modal-head {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+}
+.modal-head h3 { margin: 0; font-size: 16px; }
+.modal-body {
+  padding: 16px 18px;
+  overflow-y: auto;
+  flex: 1;
+}
+.modal-foot {
+  padding: 12px 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  background: #f8fafc;
+}
+
+.grid-item {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: #fff;
+}
+.grid-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.grid-item-title {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--text);
+}
+.grid-item textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12.5px;
+  font-family: inherit;
+  min-height: 48px;
+  resize: vertical;
+}
+
+.qcm-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  background: #fff;
+}
+.qcm-q {
+  font-weight: 700;
+  font-size: 13.5px;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.qcm-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12.5px;
+  margin-bottom: 3px;
+}
+.qcm-opt:hover { background: #f8fafc; }
+.qcm-custom {
+  width: 100%;
+  margin-top: 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12.5px;
+  font-family: inherit;
+}
